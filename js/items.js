@@ -6,7 +6,7 @@
   // 短い形を長い形にそろえる（aren't = are not など）。's は is と「〜の」があるのでそのまま
   const expand = (s) => norm(s).replace(/\bcan't\b/g, 'cannot').replace(/\bcan not\b/g, 'cannot').replace(/\bwon't\b/g, 'will not')
     .replace(/n't\b/g, ' not').replace(/'m\b/g, ' am').replace(/'re\b/g, ' are').replace(/\s+/g, ' ');
-  const DEFAULT_HINT = '色の約束を思い出そう。主語（青）はどれ？ 動詞（赤）はどれ？ 助っ人（オレンジ）はだれ？';
+  const DEFAULT_HINT = '主語（だれが）はどれ？ 動詞（どうする・＝）はどれ？ 助っ人（do・does・can）は要る？';
 
   function joinTokens(toks, end) {
     let s = toks.filter((t) => t !== '').join(' ').replace(/ ([,.!?])/g, '$1');
@@ -40,10 +40,26 @@
     do { out = arr.slice().sort(() => Math.random() - 0.5); } while (notEqualTo && arr.length > 1 && out.join('\u0001') === notEqualTo.join('\u0001') && guard++ < 20);
     return out;
   }
-  function sentenceHTML(sentence, fill) {
-    const parts = esc(sentence).split('___');
-    if (parts.length === 1) return parts[0];
-    return parts[0] + `<span class="blank">${fill ? esc(fill) : '&nbsp;'}</span>` + parts.slice(1).join('___');
+  // mark = { v: ['am'] } のように、色を付ける語（役ごと）。各語は文の中で最初に出たところだけ
+  function sentenceHTML(sentence, fill, mark) {
+    const roles = mark || {};
+    const used = new Set();
+    return String(sentence).split(' ').map((tok) => {
+      if (tok.includes('___')) {
+        const i = tok.indexOf('___');
+        return esc(tok.slice(0, i)) + `<span class="blank">${fill ? esc(fill) : '&nbsp;'}</span>` + esc(tok.slice(i + 3));
+      }
+      const m = tok.match(/^([A-Za-z'’]+)(.*)$/);
+      if (m) {
+        for (const r of Object.keys(roles)) {
+          if ((roles[r] || []).includes(m[1]) && !used.has(r + ':' + m[1])) {
+            used.add(r + ':' + m[1]);
+            return `<span class="b ${esc(r)}">${esc(m[1])}</span>${esc(m[2])}`;
+          }
+        }
+      }
+      return esc(tok);
+    }).join(' ');
   }
 
   // 読み上げ（英語）。端末に英語の声があれば使う
@@ -141,7 +157,7 @@
 
     if (item.type === 'choice') {
       const isSentenceOpts = !item.sentence;
-      body.innerHTML = (item.sentence ? `<div class="sentence">${sentenceHTML(item.sentence)}</div>` : '') +
+      body.innerHTML = (item.sentence ? `<div class="sentence">${sentenceHTML(item.sentence, '', item.mark)}</div>` : '') +
         `<div class="opts">${shuffled(item.options).map((o) => `<button class="opt ${/[ぁ-んァ-ン一-龥]/.test(o) ? 'ja-opt' : ''}" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
       body.querySelectorAll('.opt').forEach((b) => b.addEventListener('click', () => {
         const v = b.dataset.v;
@@ -157,7 +173,7 @@
         }
       }));
     } else if (item.type === 'input') {
-      body.innerHTML = `<div class="sentence">${sentenceHTML(item.sentence)}</div>
+      body.innerHTML = `<div class="sentence">${sentenceHTML(item.sentence, '', item.mark)}</div>
         ${item.base ? `<div class="muted">もとの語：<span class="en"><b>${esc(item.base)}</b></span></div>` : ''}
         <input class="ans" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" inputmode="latin" placeholder="ここに書く" aria-label="こたえ">
         <button class="btn" data-submit="1">こたえる</button>`;
