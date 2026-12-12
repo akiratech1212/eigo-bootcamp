@@ -40,10 +40,18 @@
     try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; }
   }
 
+  // 新しい形式の鍵（sb_publishable_…）は apikey の見出しだけで送る（JWT ではないので Authorization に載せない）。
+  // 古い形式の anon キー（eyJ… の JWT）なら Authorization にも載せる
+  function authHeaders() {
+    const h = { 'Content-Type': 'application/json', apikey: cfg.anonKey };
+    if (/^eyJ/.test(cfg.anonKey)) h.Authorization = `Bearer ${cfg.anonKey}`;
+    return h;
+  }
+
   async function rpc(name, args, opts) {
     const res = await fetch(`${cfg.supabaseUrl.replace(/\/$/, '')}/rest/v1/rpc/${name}`, {
       method: 'POST',
-      headers: { 'Content-Type': 'application/json', apikey: cfg.anonKey, Authorization: `Bearer ${cfg.anonKey}` },
+      headers: authHeaders(),
       body: JSON.stringify(args || {}),
       keepalive: !!(opts && opts.keepalive)
     });

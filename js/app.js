@@ -165,7 +165,7 @@
       <div class="top"><button class="back" data-go="#/" aria-label="もどる">‹</button><h1>📺 ${esc(title)}</h1></div>
       <div class="card" id="vcard"><video id="vid" controls playsinline preload="metadata" src="media/lesson${n}.mp4"></video>
         <p class="muted small">見おわったら、ノートの「説明してみよう」を声に出して言ってみよう。</p></div>
-      ${n <= 6 ? `<button class="btn" data-go="#/lesson/${n}">この回のポイントと「説明してみよう」</button>
+      ${n <= 6 ? `<button class="btn" data-go="#/lesson/${n}">ポイントと「説明してみよう」</button>
       <button class="btn sub" data-go="#/practice/${n}">この回の練習（10問）</button>` : `<button class="btn sub" data-go="#/test/B">チェックテストに挑戦</button>`}
       <button class="btn ghost" data-go="#/">ホームへ</button>`;
     watchVideo(document.getElementById('vid'), n, document.getElementById('vcard'));
