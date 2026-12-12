@@ -1,0 +1,4050 @@
+{
+ "items": [
+  {
+   "id": "s4_3sg_form-1-01",
+   "skill": "s4_3sg_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Tom ___ TV every evening.",
+   "ja": "トムは毎晩テレビを見ます。",
+   "options": [
+    "watches",
+    "watchs"
+   ],
+   "answer": "watches",
+   "hint": "watch の最後の2文字を見よう",
+   "explain": "ch で終わる語は es をつける → watches。"
+  },
+  {
+   "id": "s4_3sg_form-1-02",
+   "skill": "s4_3sg_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Lisa ___ tennis on Sundays.",
+   "ja": "リサは日曜日にテニスをします。",
+   "options": [
+    "plays",
+    "plaies"
+   ],
+   "answer": "plays",
+   "hint": "play の y の前の文字は？",
+   "explain": "play は y の前が a なので、ふつうに s → plays。y を i にするのは study のように「子音字＋y」のときだけ。"
+  },
+  {
+   "id": "s4_3sg_form-1-03",
+   "skill": "s4_3sg_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Aki ___ math every day.",
+   "ja": "アキは毎日数学を勉強します。",
+   "options": [
+    "studies",
+    "studys"
+   ],
+   "answer": "studies",
+   "hint": "study の y の前の文字は？",
+   "explain": "study は d（子音字）＋y で終わる。y を i にして es → studies。"
+  },
+  {
+   "id": "s4_3sg_form-1-04",
+   "skill": "s4_3sg_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My dog ___ a big ball.",
+   "ja": "わたしの犬は大きなボールを持っています。",
+   "options": [
+    "has",
+    "haves"
+   ],
+   "answer": "has",
+   "hint": "have はとくべつな形になる",
+   "explain": "have だけはとくべつ。主語が三単現なら has。"
+  },
+  {
+   "id": "s4_3sg_form-1-05",
+   "skill": "s4_3sg_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Ken ___ to school at eight.",
+   "ja": "ケンは8時に学校に行きます。",
+   "options": [
+    "goes",
+    "gos"
+   ],
+   "answer": "goes",
+   "hint": "go の最後の文字を見よう",
+   "explain": "o で終わる語は es をつける → goes。"
+  },
+  {
+   "id": "s4_3sg_form-1-06",
+   "skill": "s4_3sg_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Yuki ___ her bike on Sundays.",
+   "ja": "ユキは日曜日に自転車を洗います。",
+   "options": [
+    "washes",
+    "washs"
+   ],
+   "answer": "washes",
+   "hint": "wash の最後の2文字を見よう",
+   "explain": "sh で終わる語は es をつける → washes。"
+  },
+  {
+   "id": "s4_3sg_form-2-01",
+   "skill": "s4_3sg_form",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "Yuki ___ English every day.",
+   "ja": "ユキは毎日英語を勉強します。",
+   "base": "study",
+   "answer": [
+    "studies"
+   ],
+   "hint": "study の最後は「子音字＋y」",
+   "explain": "子音字＋y で終わる語は、y を i にして es → studies。"
+  },
+  {
+   "id": "s4_3sg_form-2-02",
+   "skill": "s4_3sg_form",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "Emma ___ a cat.",
+   "ja": "エマはねこを飼っています。",
+   "base": "have",
+   "answer": [
+    "has"
+   ],
+   "hint": "have はとくべつな形になる",
+   "explain": "have はとくべつ。主語が Emma（1人）なので has。"
+  },
+  {
+   "id": "s4_3sg_form-2-03",
+   "skill": "s4_3sg_form",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "Mr. Brown ___ English at our school.",
+   "ja": "ブラウン先生はわたしたちの学校で英語を教えています。",
+   "base": "teach",
+   "answer": [
+    "teaches"
+   ],
+   "hint": "teach の最後の2文字を見よう",
+   "explain": "ch で終わる語は es をつける → teaches。"
+  },
+  {
+   "id": "s4_3sg_form-2-04",
+   "skill": "s4_3sg_form",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "School ___ at three thirty.",
+   "ja": "学校は3時30分に終わります。",
+   "base": "finish",
+   "answer": [
+    "finishes"
+   ],
+   "hint": "finish の最後の2文字を見よう",
+   "explain": "主語の School は1つなので s がつく。sh で終わる語は es → finishes。"
+  },
+  {
+   "id": "s4_3sg_form-2-05",
+   "skill": "s4_3sg_form",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Lisa ___ a new notebook every month.",
+   "ja": "リサは毎月新しいノートを買います。",
+   "options": [
+    "buys",
+    "buies",
+    "buy"
+   ],
+   "answer": "buys",
+   "hint": "buy の y の前の文字は？",
+   "explain": "主語は Lisa（1人）で s がつく。buy は y の前が u なので、そのまま s → buys（buies にはしない）。"
+  },
+  {
+   "id": "s4_3sg_form-2-06",
+   "skill": "s4_3sg_form",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Emma ___ to the library after school.",
+   "ja": "エマは放課後、図書館へ行きます。",
+   "options": [
+    "goes",
+    "gos",
+    "go"
+   ],
+   "answer": "goes",
+   "hint": "go の最後の文字を見よう",
+   "explain": "主語は Emma（1人）で s がつく。go は o で終わるので es → goes。"
+  },
+  {
+   "id": "s4_3sg_form-3-01",
+   "skill": "s4_3sg_form",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしの姉は毎日英語を勉強します。",
+   "tokens": [
+    "My",
+    "sister",
+    "studys",
+    "English",
+    "every",
+    "day"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "studies",
+   "hint": "study の最後は「子音字＋y」",
+   "explain": "study は y を i にして es → studies。studys とは書かない。"
+  },
+  {
+   "id": "s4_3sg_form-3-02",
+   "skill": "s4_3sg_form",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "ケンは犬を2ひき飼っています。",
+   "tokens": [
+    "Ken",
+    "haves",
+    "two",
+    "dogs"
+   ],
+   "end": ".",
+   "wrong": 1,
+   "fix": "has",
+   "hint": "have はとくべつな形",
+   "explain": "have はとくべつで、主語が Ken なら has。haves とは書かない。"
+  },
+  {
+   "id": "s4_3sg_form-3-03",
+   "skill": "s4_3sg_form",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "エマは日曜日に図書館に行きます。",
+   "tokens": [
+    "Emma",
+    "gos",
+    "to",
+    "the",
+    "library",
+    "on",
+    "Sundays"
+   ],
+   "end": ".",
+   "wrong": 1,
+   "fix": "goes",
+   "hint": "o で終わる語は？",
+   "explain": "o で終わる語は es をつける → goes。"
+  },
+  {
+   "id": "s4_3sg_form-3-04",
+   "skill": "s4_3sg_form",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "兄は毎晩テレビを見ます。",
+   "tokens": [
+    "My",
+    "brother",
+    "watchs",
+    "TV",
+    "every",
+    "night"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "watches",
+   "hint": "ch で終わる語は？",
+   "explain": "主語は My brother（1人）なので s がつく。ch で終わる語は es → watches。"
+  },
+  {
+   "id": "s4_3sg_form-3-05",
+   "skill": "s4_3sg_form",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "母は自分の車を洗います。",
+   "tokens": [
+    "My",
+    "mother",
+    "washes",
+    "her",
+    "car"
+   ],
+   "end": ".",
+   "hint": "主語は2語。そのすぐ後ろが動詞",
+   "explain": "だれが（My mother）→ どうする（washes）→ なにを（her car）の順。wash は sh で終わるので es。"
+  },
+  {
+   "id": "s4_3sg_form-3-06",
+   "skill": "s4_3sg_form",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "ケンはいつも夕食のあとに宿題を終えます。",
+   "options": [
+    "Ken always finishes his homework after dinner.",
+    "Ken always finishs his homework after dinner.",
+    "Ken always finish his homework after dinner."
+   ],
+   "answer": "Ken always finishes his homework after dinner.",
+   "hint": "主語は三単現？ finish の最後の2文字は？",
+   "explain": "主語の Ken は1人なので s がつく。finish は sh で終わるので es → finishes。"
+  },
+  {
+   "id": "s4_3sg_judge-1-01",
+   "skill": "s4_3sg_judge",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Ken ___ soccer.",
+   "ja": "ケンはサッカーをします。",
+   "options": [
+    "play",
+    "plays"
+   ],
+   "answer": "plays",
+   "hint": "主語は I・you？ それとも1人・1つ？",
+   "explain": "Ken は I・you 以外の1人。今のことなので s がつく → plays。"
+  },
+  {
+   "id": "s4_3sg_judge-1-02",
+   "skill": "s4_3sg_judge",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I ___ dogs.",
+   "ja": "わたしは犬が好きです。",
+   "options": [
+    "like",
+    "likes"
+   ],
+   "answer": "like",
+   "hint": "主語は I・you？ それとも1人・1つ？",
+   "explain": "主語が I のときは s をつけない → like。"
+  },
+  {
+   "id": "s4_3sg_judge-1-03",
+   "skill": "s4_3sg_judge",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Yuki and Aki ___ music.",
+   "ja": "ユキとアキは音楽が好きです。",
+   "options": [
+    "like",
+    "likes"
+   ],
+   "answer": "like",
+   "hint": "主語は何人？",
+   "explain": "Yuki and Aki は2人。2人以上なら s はつけない → like。"
+  },
+  {
+   "id": "s4_3sg_judge-1-04",
+   "skill": "s4_3sg_judge",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My sister ___ a cat.",
+   "ja": "わたしの姉はねこを飼っています。",
+   "options": [
+    "have",
+    "has"
+   ],
+   "answer": "has",
+   "hint": "主語は My sister。何人？",
+   "explain": "主語は My sister（1人）。三単現なので have → has。"
+  },
+  {
+   "id": "s4_3sg_judge-1-05",
+   "skill": "s4_3sg_judge",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "You ___ English well.",
+   "ja": "あなたは英語をじょうずに話します。",
+   "options": [
+    "speak",
+    "speaks"
+   ],
+   "answer": "speak",
+   "hint": "主語は I・you？ それとも1人・1つ？",
+   "explain": "you は三単現ではない。s はつけない → speak。"
+  },
+  {
+   "id": "s4_3sg_judge-1-06",
+   "skill": "s4_3sg_judge",
+   "level": 1,
+   "type": "tag",
+   "prompt": "主語と動詞をタップしよう",
+   "ja": "兄は野球をします。",
+   "tokens": [
+    "My",
+    "brother",
+    "plays",
+    "baseball"
+   ],
+   "end": ".",
+   "targets": {
+    "subject": [
+     0,
+     1
+    ],
+    "verb": [
+     2
+    ]
+   },
+   "hint": "主語は1語とはかぎらない",
+   "explain": "主語は My brother（2語で1人）。三単現なので、動詞 plays に s がついている。"
+  },
+  {
+   "id": "s4_3sg_judge-2-01",
+   "skill": "s4_3sg_judge",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My friends ___ to school by bus.",
+   "ja": "わたしの友だちはバスで学校に行きます。",
+   "options": [
+    "go",
+    "goes",
+    "are go"
+   ],
+   "answer": "go",
+   "hint": "friends は何人？",
+   "explain": "My friends は2人以上。s はつけない → go。are を入れると動詞が2つになる。"
+  },
+  {
+   "id": "s4_3sg_judge-2-02",
+   "skill": "s4_3sg_judge",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Ken and I ___ soccer after school.",
+   "ja": "ケンとわたしは放課後サッカーをします。",
+   "options": [
+    "play",
+    "plays",
+    "am play"
+   ],
+   "answer": "play",
+   "hint": "主語は Ken and I でひとまとまり。何人？",
+   "explain": "Ken and I は2人。すぐ前の I や Ken につられない。s はつけない → play。"
+  },
+  {
+   "id": "s4_3sg_judge-2-03",
+   "skill": "s4_3sg_judge",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして書こう（そのままのこともあるよ）",
+   "sentence": "We ___ lunch at school.",
+   "ja": "わたしたちは学校で昼ごはんを食べます。",
+   "base": "eat",
+   "answer": [
+    "eat"
+   ],
+   "hint": "we は何人？",
+   "explain": "we は2人以上。s はつけないので eat のまま。"
+  },
+  {
+   "id": "s4_3sg_judge-2-04",
+   "skill": "s4_3sg_judge",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして書こう（そのままのこともあるよ）",
+   "sentence": "My mother ___ dinner every day.",
+   "ja": "母は毎日夕食を作ります。",
+   "base": "cook",
+   "answer": [
+    "cooks"
+   ],
+   "hint": "主語は My mother。何人？",
+   "explain": "主語は My mother（1人）。三単現なので s → cooks。"
+  },
+  {
+   "id": "s4_3sg_judge-2-05",
+   "skill": "s4_3sg_judge",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Yuki's cat ___ fish.",
+   "ja": "ユキのねこは魚が好きです。",
+   "options": [
+    "like",
+    "likes",
+    "is like"
+   ],
+   "answer": "likes",
+   "hint": "主語は Yuki's cat。だれの、なに？",
+   "explain": "主語は Yuki's cat（ユキのねこ・1ぴき）。三単現なので likes。"
+  },
+  {
+   "id": "s4_3sg_judge-2-06",
+   "skill": "s4_3sg_judge",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "The children ___ in the park.",
+   "ja": "子どもたちは公園で遊びます。",
+   "options": [
+    "play",
+    "plays",
+    "are play"
+   ],
+   "answer": "play",
+   "hint": "children は child の、どんな形？",
+   "explain": "children は child の2人以上の形。s はつけない → play。"
+  },
+  {
+   "id": "s4_3sg_judge-3-01",
+   "skill": "s4_3sg_judge",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "エマは音楽がとても好きです。",
+   "tokens": [
+    "Emma",
+    "like",
+    "music",
+    "very",
+    "much"
+   ],
+   "end": ".",
+   "wrong": 1,
+   "fix": "likes",
+   "hint": "主語は I・you？ それとも1人？",
+   "explain": "Emma は1人。三単現なので like に s をつける → likes。"
+  },
+  {
+   "id": "s4_3sg_judge-3-02",
+   "skill": "s4_3sg_judge",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしの両親は土曜日に働きます。",
+   "tokens": [
+    "My",
+    "parents",
+    "works",
+    "on",
+    "Saturdays"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "work",
+   "hint": "parents は何人？",
+   "explain": "parents（両親）は2人。s はつけない → work。"
+  },
+  {
+   "id": "s4_3sg_judge-3-03",
+   "skill": "s4_3sg_judge",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "ケンとトムは野球をします。",
+   "tokens": [
+    "Ken",
+    "and",
+    "Tom",
+    "plays",
+    "baseball"
+   ],
+   "end": ".",
+   "wrong": 3,
+   "fix": "play",
+   "hint": "主語は Ken and Tom でひとまとまり",
+   "explain": "Ken and Tom は2人。s はつけない → play。"
+  },
+  {
+   "id": "s4_3sg_judge-3-04",
+   "skill": "s4_3sg_judge",
+   "level": 3,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして書こう（そのままのこともあるよ）",
+   "sentence": "My grandmother ___ near our house.",
+   "ja": "祖母はわたしたちの家の近くに住んでいます。",
+   "base": "live",
+   "answer": [
+    "lives"
+   ],
+   "hint": "主語は My grandmother。何人？",
+   "explain": "主語は My grandmother（1人）。三単現なので s → lives。"
+  },
+  {
+   "id": "s4_3sg_judge-3-05",
+   "skill": "s4_3sg_judge",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "ユキとわたしは毎日テニスをします。",
+   "options": [
+    "Yuki and I play tennis every day.",
+    "Yuki and I plays tennis every day.",
+    "Yuki and I am play tennis every day."
+   ],
+   "answer": "Yuki and I play tennis every day.",
+   "hint": "主語は何人？ 動詞はいくつ？",
+   "explain": "Yuki and I は2人なので s はつけない。am を入れると動詞が2つになる。"
+  },
+  {
+   "id": "s4_3sg_judge-3-06",
+   "skill": "s4_3sg_judge",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "兄は毎日英語を勉強します。",
+   "options": [
+    "My brother studies English every day.",
+    "My brother study English every day.",
+    "My brother studys English every day.",
+    "My brother is study English every day."
+   ],
+   "answer": "My brother studies English every day.",
+   "hint": "主語は1人？ study の s のつけ方は？",
+   "explain": "主語は My brother（1人）なので s がつく。study は y を i にして es → studies。"
+  },
+  {
+   "id": "s4_does-1-01",
+   "skill": "s4_does",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Ken doesn't ___ tennis.",
+   "ja": "ケンはテニスをしません。",
+   "options": [
+    "play",
+    "plays"
+   ],
+   "answer": "play",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "s は1つの文に1回だけ。doesn't が s を持っていくので、動詞はもとの形 play。"
+  },
+  {
+   "id": "s4_does-1-02",
+   "skill": "s4_does",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Does Emma ___ cats?",
+   "ja": "エマはねこが好きですか。",
+   "options": [
+    "like",
+    "likes"
+   ],
+   "answer": "like",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "s は1つの文に1回だけ。Does が s を持っていくので like。"
+  },
+  {
+   "id": "s4_does-1-03",
+   "skill": "s4_does",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "___ Yuki study English?",
+   "ja": "ユキは英語を勉強しますか。",
+   "options": [
+    "Do",
+    "Does"
+   ],
+   "answer": "Does",
+   "hint": "主語の Yuki は三単現？",
+   "explain": "Yuki は三単現。かくれた助っ人は does。だから Does を前に出す。"
+  },
+  {
+   "id": "s4_does-1-04",
+   "skill": "s4_does",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My father ___ drink coffee.",
+   "ja": "父はコーヒーを飲みません。",
+   "options": [
+    "don't",
+    "doesn't"
+   ],
+   "answer": "doesn't",
+   "hint": "主語の My father は三単現？",
+   "explain": "主語は My father（1人）。助っ人は does なので doesn't。"
+  },
+  {
+   "id": "s4_does-1-05",
+   "skill": "s4_does",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Does Tom play the guitar? — Yes, he ___.",
+   "ja": "トムはギターをひきますか。— はい、ひきます。",
+   "options": [
+    "do",
+    "does"
+   ],
+   "answer": "does",
+   "hint": "聞かれた助っ人で答える",
+   "explain": "Does で聞かれたら does で答える。"
+  },
+  {
+   "id": "s4_does-1-06",
+   "skill": "s4_does",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Does your sister like dogs? — No, she ___.",
+   "ja": "あなたのお姉さんは犬が好きですか。— いいえ、好きではありません。",
+   "options": [
+    "doesn't",
+    "don't",
+    "isn't"
+   ],
+   "answer": "doesn't",
+   "hint": "聞かれた助っ人で答える",
+   "explain": "Does の質問には does で答える。いいえなら doesn't。"
+  },
+  {
+   "id": "s4_does-2-01",
+   "skill": "s4_does",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "He doesn't ___ a bike.",
+   "ja": "彼は自転車を持っていません。",
+   "options": [
+    "have",
+    "has",
+    "having"
+   ],
+   "answer": "have",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "doesn't のあとは、もとの形。has ではなく have。"
+  },
+  {
+   "id": "s4_does-2-02",
+   "skill": "s4_does",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Does she ___ to school by bus?",
+   "ja": "彼女はバスで学校に行きますか。",
+   "options": [
+    "go",
+    "goes",
+    "going"
+   ],
+   "answer": "go",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "Does が s を持っていくので、動詞はもとの形 go。"
+  },
+  {
+   "id": "s4_does-2-03",
+   "skill": "s4_does",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "Ken ___ like milk.",
+   "ja": "ケンは牛乳が好きではありません。",
+   "answer": [
+    "doesn't"
+   ],
+   "hint": "Ken は三単現。助っ人はだれ？",
+   "explain": "Ken は三単現なので、助っ人は does。does not を短くして doesn't。"
+  },
+  {
+   "id": "s4_does-2-04",
+   "skill": "s4_does",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "___ your mother cook every day?",
+   "ja": "あなたのお母さんは毎日料理をしますか。",
+   "answer": [
+    "Does"
+   ],
+   "hint": "your mother は三単現？",
+   "explain": "your mother は1人なので、助っ人 does を前に出す。"
+  },
+  {
+   "id": "s4_does-2-05",
+   "skill": "s4_does",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして書こう（そのままのこともあるよ）",
+   "sentence": "Does Yuki ___ math every day?",
+   "ja": "ユキは毎日数学を勉強しますか。",
+   "base": "study",
+   "answer": [
+    "study"
+   ],
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "Does が s を持っていくので、動詞はもとの形 study のまま。"
+  },
+  {
+   "id": "s4_does-2-06",
+   "skill": "s4_does",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Does Ken have a dog? — Yes, ___.",
+   "ja": "ケンは犬を飼っていますか。— はい、飼っています。",
+   "options": [
+    "he does",
+    "he do",
+    "he is"
+   ],
+   "answer": "he does",
+   "hint": "Ken を代名詞にすると？ 助っ人は？",
+   "explain": "Ken は he で答える。Does で聞かれたら does で答える。"
+  },
+  {
+   "id": "s4_does-3-01",
+   "skill": "s4_does",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "エマはテレビを見ません。",
+   "tokens": [
+    "Emma",
+    "doesn't",
+    "watch",
+    "TV"
+   ],
+   "end": ".",
+   "proper": [
+    "Emma",
+    "TV"
+   ],
+   "hint": "助っ人 doesn't は動詞の前",
+   "explain": "だれが（Emma）→ 助っ人（doesn't）→ どうする（watch）→ なにを（TV）。doesn't のあとはもとの形。"
+  },
+  {
+   "id": "s4_does-3-02",
+   "skill": "s4_does",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたのお姉さんはピアノをひきますか。",
+   "tokens": [
+    "Does",
+    "your",
+    "sister",
+    "play",
+    "the",
+    "piano"
+   ],
+   "end": "?",
+   "hint": "疑問文は助っ人がいちばん前",
+   "explain": "助っ人 Does を前に出して、主語 your sister、動詞はもとの形 play。"
+  },
+  {
+   "id": "s4_does-3-03",
+   "skill": "s4_does",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "リサは数学が好きではありません。",
+   "tokens": [
+    "Lisa",
+    "doesn't",
+    "likes",
+    "math"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "like",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "s は1つの文に1回だけ。doesn't があるので likes ではなく like。"
+  },
+  {
+   "id": "s4_does-3-04",
+   "skill": "s4_does",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "あなたのお兄さんは自転車を持っていますか。",
+   "tokens": [
+    "Does",
+    "your",
+    "brother",
+    "has",
+    "a",
+    "bike"
+   ],
+   "end": "?",
+   "wrong": 3,
+   "fix": "have",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "Does が s を持っていくので、has ではなくもとの形 have。"
+  },
+  {
+   "id": "s4_does-3-05",
+   "skill": "s4_does",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "母はコーヒーを飲みません。",
+   "tokens": [
+    "My",
+    "mother",
+    "don't",
+    "drink",
+    "coffee"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "doesn't",
+   "hint": "主語の My mother は三単現？",
+   "explain": "主語は My mother（1人）。助っ人は does なので doesn't。"
+  },
+  {
+   "id": "s4_does-3-06",
+   "skill": "s4_does",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "ケンは日曜日には勉強しません。",
+   "options": [
+    "Ken doesn't study on Sundays.",
+    "Ken doesn't studies on Sundays.",
+    "Ken don't study on Sundays.",
+    "Ken isn't study on Sundays."
+   ],
+   "answer": "Ken doesn't study on Sundays.",
+   "hint": "助っ人はだれ？ そのあとの動詞の形は？",
+   "explain": "Ken は三単現なので doesn't。s は1回だけなので study はもとの形。study は一般動詞なので isn't は使わない。"
+  },
+  {
+   "id": "s4_pronoun-1-01",
+   "skill": "s4_pronoun",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I like ___.",
+   "ja": "わたしは彼が好きです。",
+   "options": [
+    "he",
+    "him"
+   ],
+   "answer": "him",
+   "hint": "置く場所はどこ？ 動詞の後ろなら「〜を・に」の形",
+   "explain": "like の後ろは「〜を」の形。he ではなく him。"
+  },
+  {
+   "id": "s4_pronoun-1-02",
+   "skill": "s4_pronoun",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "This is ___ bag.",
+   "ja": "これは彼女のかばんです。",
+   "options": [
+    "she",
+    "her"
+   ],
+   "answer": "her",
+   "hint": "「彼女は」？「彼女の」？",
+   "explain": "「彼女の」かばん → her bag。"
+  },
+  {
+   "id": "s4_pronoun-1-03",
+   "skill": "s4_pronoun",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "___ is my friend.",
+   "ja": "彼はわたしの友だちです。",
+   "options": [
+    "He",
+    "Him"
+   ],
+   "answer": "He",
+   "hint": "主語の場所は「〜は」の形",
+   "explain": "文のいちばん前（主語の場所）は「〜は」の形 → He。"
+  },
+  {
+   "id": "s4_pronoun-1-04",
+   "skill": "s4_pronoun",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Look at ___.",
+   "ja": "彼らを見て。",
+   "options": [
+    "they",
+    "them"
+   ],
+   "answer": "them",
+   "hint": "置く場所はどこ？ 動詞の後ろなら「〜を・に」の形",
+   "explain": "look at（〜を見る）の後ろは「〜を」の形 → them。"
+  },
+  {
+   "id": "s4_pronoun-1-05",
+   "skill": "s4_pronoun",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Is this ___ pen?",
+   "ja": "これはあなたのペンですか。",
+   "options": [
+    "you",
+    "your"
+   ],
+   "answer": "your",
+   "hint": "「あなたは」？「あなたの」？",
+   "explain": "「あなたの」ペン → your pen。"
+  },
+  {
+   "id": "s4_pronoun-1-06",
+   "skill": "s4_pronoun",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Whose bag is this? — It's ___.",
+   "ja": "これはだれのかばんですか。— わたしのものです。",
+   "options": [
+    "my",
+    "mine"
+   ],
+   "answer": "mine",
+   "hint": "「わたしの」？「わたしのもの」？",
+   "explain": "「わたしのもの」は mine。my はあとに名詞が要る（my bag）。"
+  },
+  {
+   "id": "s4_pronoun-2-01",
+   "skill": "s4_pronoun",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Do you know ___?",
+   "ja": "あなたは彼女を知っていますか。",
+   "options": [
+    "she",
+    "her",
+    "hers"
+   ],
+   "answer": "her",
+   "hint": "置く場所はどこ？ 動詞の後ろなら「〜を・に」の形",
+   "explain": "know の後ろは「〜を」の形 → her。"
+  },
+  {
+   "id": "s4_pronoun-2-02",
+   "skill": "s4_pronoun",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "This is ___ classroom.",
+   "ja": "ここはわたしたちの教室です。",
+   "options": [
+    "our",
+    "us",
+    "ours"
+   ],
+   "answer": "our",
+   "hint": "「わたしたちの」教室",
+   "explain": "「わたしたちの」教室 → our classroom。"
+  },
+  {
+   "id": "s4_pronoun-2-03",
+   "skill": "s4_pronoun",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Emma helps ___ every day.",
+   "ja": "エマは毎日わたしたちを手伝ってくれます。",
+   "options": [
+    "we",
+    "our",
+    "us"
+   ],
+   "answer": "us",
+   "hint": "置く場所はどこ？ 動詞の後ろなら「〜を・に」の形",
+   "explain": "helps の後ろは「〜を・に」の形 → us。"
+  },
+  {
+   "id": "s4_pronoun-2-04",
+   "skill": "s4_pronoun",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "This pencil is ___.",
+   "ja": "このえんぴつはわたしのものです。",
+   "options": [
+    "my",
+    "me",
+    "mine"
+   ],
+   "answer": "mine",
+   "hint": "「わたしのもの」は？",
+   "explain": "「わたしのもの」は mine。あとに名詞が無いので my は使えない。"
+  },
+  {
+   "id": "s4_pronoun-2-05",
+   "skill": "s4_pronoun",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "I know ___ well.",
+   "ja": "わたしは彼のことをよく知っています。",
+   "base": "he",
+   "answer": [
+    "him"
+   ],
+   "hint": "置く場所はどこ？ 動詞の後ろなら「〜を・に」の形",
+   "explain": "know の後ろは「〜を」の形。he → him。"
+  },
+  {
+   "id": "s4_pronoun-2-06",
+   "skill": "s4_pronoun",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "That bike is ___.",
+   "ja": "あの自転車は彼女のものです。",
+   "base": "she",
+   "answer": [
+    "hers"
+   ],
+   "hint": "「彼女のもの」の形は？",
+   "explain": "「彼女のもの」は hers。"
+  },
+  {
+   "id": "s4_pronoun-3-01",
+   "skill": "s4_pronoun",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あれはだれのペンですか。",
+   "tokens": [
+    "Whose pen",
+    "is",
+    "that"
+   ],
+   "end": "?",
+   "hint": "Whose pen で1つのかたまり",
+   "explain": "Whose pen（だれのペン）がいちばん前。そのあとは疑問文の形 is that。"
+  },
+  {
+   "id": "s4_pronoun-3-02",
+   "skill": "s4_pronoun",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "わたしは彼女のお兄さんを知っています。",
+   "tokens": [
+    "I",
+    "know",
+    "her",
+    "brother"
+   ],
+   "end": ".",
+   "proper": [
+    "I"
+   ],
+   "hint": "だれが → どうする → だれを",
+   "explain": "だれが（I）→ どうする（know）→ だれを（her brother）。her は「彼女の」。"
+  },
+  {
+   "id": "s4_pronoun-3-03",
+   "skill": "s4_pronoun",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしは彼がとても好きです。",
+   "tokens": [
+    "I",
+    "like",
+    "he",
+    "very",
+    "much"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "him",
+   "hint": "置く場所はどこ？ 動詞の後ろなら「〜を・に」の形",
+   "explain": "like の後ろは「〜を」の形。he ではなく him。"
+  },
+  {
+   "id": "s4_pronoun-3-04",
+   "skill": "s4_pronoun",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "あのかばんはわたしのものです。",
+   "tokens": [
+    "That",
+    "bag",
+    "is",
+    "my"
+   ],
+   "end": ".",
+   "wrong": 3,
+   "fix": "mine",
+   "hint": "「わたしの」？「わたしのもの」？",
+   "explain": "「わたしのもの」は mine。my は my bag のように名詞の前に置く。"
+  },
+  {
+   "id": "s4_pronoun-3-05",
+   "skill": "s4_pronoun",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "ケンは彼女の宿題を手伝います。",
+   "tokens": [
+    "Ken",
+    "helps",
+    "she",
+    "with",
+    "her",
+    "homework"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "her",
+   "hint": "置く場所はどこ？ 動詞の後ろなら「〜を・に」の形",
+   "explain": "helps の後ろは「〜を・に」の形 → her。with her homework の her（彼女の）は合っている。"
+  },
+  {
+   "id": "s4_pronoun-3-06",
+   "skill": "s4_pronoun",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "彼女は彼が好きです。",
+   "options": [
+    "She likes him.",
+    "Her likes him.",
+    "She like him.",
+    "She likes he."
+   ],
+   "answer": "She likes him.",
+   "hint": "主語の形・動詞の s・動詞の後ろの形の3つを見よう",
+   "explain": "主語の場所は She。三単現なので likes。動詞の後ろは「〜を」の形 him。"
+  },
+  {
+   "id": "s5_wh_choice-1-01",
+   "skill": "s5_wh_choice",
+   "level": 1,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ is that girl? — She is Lisa.",
+   "ja": "答え：彼女はリサです。",
+   "options": [
+    "Who",
+    "What"
+   ],
+   "answer": "Who",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが人の名前（Lisa）なので、Who（だれ）で聞く。"
+  },
+  {
+   "id": "s5_wh_choice-1-02",
+   "skill": "s5_wh_choice",
+   "level": 1,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ do you have in your bag? — I have a notebook.",
+   "ja": "答え：ノートを持っています。",
+   "options": [
+    "What",
+    "Where"
+   ],
+   "answer": "What",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えがもの（a notebook）なので、What（なに）で聞く。"
+  },
+  {
+   "id": "s5_wh_choice-1-03",
+   "skill": "s5_wh_choice",
+   "level": 1,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ is the cat? — It's under the table.",
+   "ja": "答え：テーブルの下にいます。",
+   "options": [
+    "Where",
+    "When"
+   ],
+   "answer": "Where",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが場所（under the table）なので、Where（どこ）で聞く。"
+  },
+  {
+   "id": "s5_wh_choice-1-04",
+   "skill": "s5_wh_choice",
+   "level": 1,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ do you practice the piano? — After dinner.",
+   "ja": "答え：夕食のあとです。",
+   "options": [
+    "When",
+    "Where"
+   ],
+   "answer": "When",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが時（after dinner）なので、When（いつ）で聞く。"
+  },
+  {
+   "id": "s5_wh_choice-1-05",
+   "skill": "s5_wh_choice",
+   "level": 1,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ do you go to school? — By bike.",
+   "ja": "答え：自転車で行きます。",
+   "options": [
+    "How",
+    "Who"
+   ],
+   "answer": "How",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えがやり方（by bike）なので、How（どうやって）で聞く。"
+  },
+  {
+   "id": "s5_wh_choice-1-06",
+   "skill": "s5_wh_choice",
+   "level": 1,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ do you like, dogs or cats? — I like cats.",
+   "ja": "答え：ねこが好きです。",
+   "options": [
+    "Which",
+    "Who"
+   ],
+   "answer": "Which",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "dogs or cats の2つからえらぶので、Which（どちら）で聞く。"
+  },
+  {
+   "id": "s5_wh_choice-2-01",
+   "skill": "s5_wh_choice",
+   "level": 2,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ does Ken live? — He lives near the station.",
+   "ja": "答え：彼は駅の近くに住んでいます。",
+   "options": [
+    "Where",
+    "When",
+    "What",
+    "Who"
+   ],
+   "answer": "Where",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが場所（near the station）なので Where。"
+  },
+  {
+   "id": "s5_wh_choice-2-02",
+   "skill": "s5_wh_choice",
+   "level": 2,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ is your birthday? — It's in May.",
+   "ja": "答え：5月です。",
+   "options": [
+    "When",
+    "Where",
+    "What",
+    "Who"
+   ],
+   "answer": "When",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが時（in May）なので When。"
+  },
+  {
+   "id": "s5_wh_choice-2-03",
+   "skill": "s5_wh_choice",
+   "level": 2,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ is that man? — He is Mr. Brown.",
+   "ja": "答え：彼はブラウン先生です。",
+   "options": [
+    "Who",
+    "What",
+    "Whose",
+    "Where"
+   ],
+   "answer": "Who",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが人の名前（Mr. Brown）なので Who。"
+  },
+  {
+   "id": "s5_wh_choice-2-04",
+   "skill": "s5_wh_choice",
+   "level": 2,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ notebook is this? — It's Emma's.",
+   "ja": "答え：エマのものです。",
+   "options": [
+    "Whose",
+    "Who",
+    "What",
+    "Where"
+   ],
+   "answer": "Whose",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが「エマのもの」なので Whose（だれの）。Whose notebook で1つのかたまり。"
+  },
+  {
+   "id": "s5_wh_choice-2-05",
+   "skill": "s5_wh_choice",
+   "level": 2,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ does your sister go to school? — She goes by bus.",
+   "ja": "答え：バスで行きます。",
+   "options": [
+    "How",
+    "What",
+    "When",
+    "Where"
+   ],
+   "answer": "How",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えがやり方（by bus）なので How。"
+  },
+  {
+   "id": "s5_wh_choice-2-06",
+   "skill": "s5_wh_choice",
+   "level": 2,
+   "type": "choice",
+   "prompt": "答えに合う疑問詞をえらぼう",
+   "sentence": "___ does Mike do after school? — He plays basketball.",
+   "ja": "答え：彼はバスケットボールをします。",
+   "options": [
+    "What",
+    "Who",
+    "Where",
+    "How"
+   ],
+   "answer": "What",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが「すること」（バスケットボールをする）なので What。"
+  },
+  {
+   "id": "s5_wh_choice-3-01",
+   "skill": "s5_wh_choice",
+   "level": 3,
+   "type": "input",
+   "prompt": "答えに合う疑問詞を1語で書こう",
+   "sentence": "___ do you eat lunch? — In the classroom.",
+   "ja": "答え：教室で食べます。",
+   "answer": [
+    "Where"
+   ],
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが場所（in the classroom）なので Where。"
+  },
+  {
+   "id": "s5_wh_choice-3-02",
+   "skill": "s5_wh_choice",
+   "level": 3,
+   "type": "input",
+   "prompt": "答えに合う疑問詞を1語で書こう",
+   "sentence": "___ does Emma play the piano? — On Sundays.",
+   "ja": "答え：日曜日です。",
+   "answer": [
+    "When"
+   ],
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが時（on Sundays）なので When。"
+  },
+  {
+   "id": "s5_wh_choice-3-03",
+   "skill": "s5_wh_choice",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "あなたはいつテニスをしますか。",
+   "tokens": [
+    "Where",
+    "do",
+    "you",
+    "play",
+    "tennis"
+   ],
+   "end": "?",
+   "wrong": 0,
+   "fix": "When",
+   "hint": "日本語では、なにを聞いている？",
+   "explain": "「いつ」を聞くので When。Where は「どこ」。"
+  },
+  {
+   "id": "s5_wh_choice-3-04",
+   "skill": "s5_wh_choice",
+   "level": 3,
+   "type": "choice",
+   "prompt": "答えに合う質問をえらぼう",
+   "sentence": "___ — I study English after dinner.",
+   "ja": "答え：わたしは夕食のあとに英語を勉強します。",
+   "options": [
+    "When do you study English?",
+    "Where do you study English?",
+    "How do you study English?"
+   ],
+   "answer": "When do you study English?",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えの after dinner は時。時を聞くのは When。"
+  },
+  {
+   "id": "s5_wh_choice-3-05",
+   "skill": "s5_wh_choice",
+   "level": 3,
+   "type": "choice",
+   "prompt": "答えに合う質問をえらぼう",
+   "sentence": "___ — She is my sister.",
+   "ja": "答え：彼女はわたしの姉です。",
+   "options": [
+    "Who is that girl?",
+    "What is that girl?",
+    "Where is that girl?"
+   ],
+   "answer": "Who is that girl?",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが人（my sister）なので Who。"
+  },
+  {
+   "id": "s5_wh_choice-3-06",
+   "skill": "s5_wh_choice",
+   "level": 3,
+   "type": "choice",
+   "prompt": "答えに合う質問をえらぼう",
+   "sentence": "___ — It's Ken's.",
+   "ja": "答え：ケンのものです。",
+   "options": [
+    "Whose bike is this?",
+    "Who bike is this?",
+    "Where is the bike?"
+   ],
+   "answer": "Whose bike is this?",
+   "hint": "答えの文の、聞かれているところを見よう",
+   "explain": "答えが「ケンのもの」なので Whose bike（だれの自転車）。Who bike とは言わない。"
+  },
+  {
+   "id": "s5_wh_order-1-01",
+   "skill": "s5_wh_order",
+   "level": 1,
+   "type": "choice",
+   "prompt": "正しい文をえらぼう",
+   "ja": "あなたはどこに住んでいますか。",
+   "options": [
+    "Where do you live?",
+    "Where you live?",
+    "Where live you?"
+   ],
+   "answer": "Where do you live?",
+   "hint": "疑問詞のあとは、ふつうの疑問文の形",
+   "explain": "Where のあとに疑問文 do you live を置く。do をわすれない。"
+  },
+  {
+   "id": "s5_wh_order-1-02",
+   "skill": "s5_wh_order",
+   "level": 1,
+   "type": "choice",
+   "prompt": "正しい文をえらぼう",
+   "ja": "これは何ですか。",
+   "options": [
+    "What is this?",
+    "What this is?",
+    "This is what?"
+   ],
+   "answer": "What is this?",
+   "hint": "疑問詞のあとは、ふつうの疑問文の形",
+   "explain": "Is this a pen? の a pen を What にして前へ → What is this?"
+  },
+  {
+   "id": "s5_wh_order-1-03",
+   "skill": "s5_wh_order",
+   "level": 1,
+   "type": "choice",
+   "prompt": "正しい文をえらぼう",
+   "ja": "あなたはいつテニスをしますか。",
+   "options": [
+    "When do you play tennis?",
+    "When you play tennis?",
+    "When play you tennis?"
+   ],
+   "answer": "When do you play tennis?",
+   "hint": "疑問詞のあとは、ふつうの疑問文の形",
+   "explain": "When のあとに疑問文 do you play tennis を置く。"
+  },
+  {
+   "id": "s5_wh_order-1-04",
+   "skill": "s5_wh_order",
+   "level": 1,
+   "type": "choice",
+   "prompt": "正しい文をえらぼう",
+   "ja": "あなたは何のスポーツが好きですか。",
+   "options": [
+    "What sport do you like?",
+    "What do you like sport?",
+    "What sport you like?"
+   ],
+   "answer": "What sport do you like?",
+   "hint": "What＋名詞で1つのかたまり",
+   "explain": "What sport（何のスポーツ）を前に出し、そのあとに疑問文 do you like。"
+  },
+  {
+   "id": "s5_wh_order-1-05",
+   "skill": "s5_wh_order",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "What ___ you have in your bag?",
+   "ja": "あなたはかばんに何を持っていますか。",
+   "options": [
+    "do",
+    "are"
+   ],
+   "answer": "do",
+   "hint": "have は be動詞？ 一般動詞？",
+   "explain": "have は一般動詞なので、助っ人は do。What のあとに do you have。"
+  },
+  {
+   "id": "s5_wh_order-1-06",
+   "skill": "s5_wh_order",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Who ___ that boy?",
+   "ja": "あの男の子はだれですか。",
+   "options": [
+    "is",
+    "does"
+   ],
+   "answer": "is",
+   "hint": "動詞はほかにある？",
+   "explain": "ほかに動詞がないので be動詞の文。Is that boy 〜? の前に Who → Who is that boy?"
+  },
+  {
+   "id": "s5_wh_order-2-01",
+   "skill": "s5_wh_order",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Where ___ Emma live?",
+   "ja": "エマはどこに住んでいますか。",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": "does",
+   "hint": "主語の Emma は三単現？",
+   "explain": "Emma は三単現。live は一般動詞なので、助っ人は does。"
+  },
+  {
+   "id": "s5_wh_order-2-02",
+   "skill": "s5_wh_order",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "What ___ your sister like?",
+   "ja": "あなたのお姉さんは何が好きですか。",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": "does",
+   "hint": "主語の your sister は三単現？",
+   "explain": "your sister は1人。like は一般動詞なので、助っ人は does。"
+  },
+  {
+   "id": "s5_wh_order-2-03",
+   "skill": "s5_wh_order",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "When ___ you practice the piano?",
+   "ja": "あなたはいつピアノを練習しますか。",
+   "answer": [
+    "do"
+   ],
+   "hint": "疑問詞のあとは、ふつうの疑問文の形",
+   "explain": "practice は一般動詞。When のあとに疑問文 do you practice。"
+  },
+  {
+   "id": "s5_wh_order-2-04",
+   "skill": "s5_wh_order",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "Where ___ my pen?",
+   "ja": "わたしのペンはどこですか。",
+   "answer": [
+    "is"
+   ],
+   "hint": "ほかに動詞がある？",
+   "explain": "ほかに動詞がないので be動詞。Is my pen 〜? の前に Where → Where is my pen?"
+  },
+  {
+   "id": "s5_wh_order-2-05",
+   "skill": "s5_wh_order",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "What does Ken ___ after school?",
+   "ja": "ケンは放課後に何をしますか。",
+   "options": [
+    "do",
+    "does",
+    "doing"
+   ],
+   "answer": "do",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "前の does は助っ人、後ろの do は「する」。does が s を持っていくので do。"
+  },
+  {
+   "id": "s5_wh_order-2-06",
+   "skill": "s5_wh_order",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Where does Lisa ___ tennis?",
+   "ja": "リサはどこでテニスをしますか。",
+   "options": [
+    "play",
+    "plays",
+    "playing"
+   ],
+   "answer": "play",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "does が s を持っていくので、動詞はもとの形 play。"
+  },
+  {
+   "id": "s5_wh_order-3-01",
+   "skill": "s5_wh_order",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "アキはどこでテニスを練習しますか。",
+   "tokens": [
+    "Where",
+    "does",
+    "Aki",
+    "practice",
+    "tennis"
+   ],
+   "end": "?",
+   "proper": [
+    "Aki"
+   ],
+   "hint": "疑問詞のあとは、ふつうの疑問文の形",
+   "explain": "① Does Aki practice tennis 〜? ② 場所を Where に ③ Where を前へ。"
+  },
+  {
+   "id": "s5_wh_order-3-02",
+   "skill": "s5_wh_order",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたのお父さんは何を料理しますか。",
+   "tokens": [
+    "What",
+    "does",
+    "your",
+    "father",
+    "cook"
+   ],
+   "end": "?",
+   "hint": "疑問詞のあとは、ふつうの疑問文の形",
+   "explain": "What のあとに疑問文 does your father cook。your father は三単現なので does。"
+  },
+  {
+   "id": "s5_wh_order-3-03",
+   "skill": "s5_wh_order",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "エマはいつ英語を勉強しますか。",
+   "tokens": [
+    "When",
+    "does",
+    "Emma",
+    "study",
+    "English"
+   ],
+   "end": "?",
+   "proper": [
+    "Emma",
+    "English"
+   ],
+   "hint": "疑問詞のあとは、ふつうの疑問文の形",
+   "explain": "When ＋ does Emma study English。does のあとはもとの形 study。"
+  },
+  {
+   "id": "s5_wh_order-3-04",
+   "skill": "s5_wh_order",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あの背の高い男の子はだれですか。",
+   "tokens": [
+    "Who",
+    "is",
+    "that",
+    "tall",
+    "boy"
+   ],
+   "end": "?",
+   "hint": "疑問詞のあとは、ふつうの疑問文の形",
+   "explain": "Who ＋ be動詞の疑問文 is that tall boy。tall boy でひとまとまり。"
+  },
+  {
+   "id": "s5_wh_order-3-05",
+   "skill": "s5_wh_order",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "エマは何が好きですか。",
+   "tokens": [
+    "What",
+    "do",
+    "Emma",
+    "like"
+   ],
+   "end": "?",
+   "wrong": 1,
+   "fix": "does",
+   "hint": "主語の Emma は三単現？",
+   "explain": "Emma は三単現なので、助っ人は does。What does Emma like?"
+  },
+  {
+   "id": "s5_wh_order-3-06",
+   "skill": "s5_wh_order",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "あなたはどこに住んでいますか。",
+   "tokens": [
+    "Where",
+    "is",
+    "you",
+    "live"
+   ],
+   "end": "?",
+   "wrong": 1,
+   "fix": "do",
+   "hint": "live は be動詞？ 一般動詞？",
+   "explain": "live は一般動詞なので、助っ人は do。is を使うのは be動詞の文。"
+  },
+  {
+   "id": "s5_wh_answer-1-01",
+   "skill": "s5_wh_answer",
+   "level": 1,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "What is this? — ___",
+   "ja": "これは何ですか。",
+   "options": [
+    "It's a pen.",
+    "Yes, it is.",
+    "No, it isn't."
+   ],
+   "answer": "It's a pen.",
+   "hint": "Yes / No で答える質問？ 聞かれているのはどこ？",
+   "explain": "What（なに）と聞かれたら、なにかを答える。疑問詞の質問に Yes / No は使わない。"
+  },
+  {
+   "id": "s5_wh_answer-1-02",
+   "skill": "s5_wh_answer",
+   "level": 1,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "Where is my bag? — ___",
+   "ja": "わたしのかばんはどこですか。",
+   "options": [
+    "It's on the chair.",
+    "Yes, it is.",
+    "It's blue."
+   ],
+   "answer": "It's on the chair.",
+   "hint": "Yes / No で答える質問？ 聞かれているのはどこ？",
+   "explain": "Where（どこ）と聞かれたので、場所（on the chair）を答える。"
+  },
+  {
+   "id": "s5_wh_answer-1-03",
+   "skill": "s5_wh_answer",
+   "level": 1,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "Who is that boy? — ___",
+   "ja": "あの男の子はだれですか。",
+   "options": [
+    "He is Tom.",
+    "Yes, he is.",
+    "He is tall."
+   ],
+   "answer": "He is Tom.",
+   "hint": "Yes / No で答える質問？ 聞かれているのはどこ？",
+   "explain": "Who（だれ）と聞かれたので、だれか（Tom）を答える。"
+  },
+  {
+   "id": "s5_wh_answer-1-04",
+   "skill": "s5_wh_answer",
+   "level": 1,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "When do you play tennis? — ___",
+   "ja": "あなたはいつテニスをしますか。",
+   "options": [
+    "I play tennis on Sundays.",
+    "Yes, I do.",
+    "I play tennis in the park."
+   ],
+   "answer": "I play tennis on Sundays.",
+   "hint": "Yes / No で答える質問？ 聞かれているのはどこ？",
+   "explain": "When（いつ）と聞かれたので、時（on Sundays）を答える。in the park は場所。"
+  },
+  {
+   "id": "s5_wh_answer-1-05",
+   "skill": "s5_wh_answer",
+   "level": 1,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "Where do you live? — ___",
+   "ja": "あなたはどこに住んでいますか。",
+   "options": [
+    "I live near the station.",
+    "Yes, I do.",
+    "No, I don't."
+   ],
+   "answer": "I live near the station.",
+   "hint": "Yes / No で答える質問？ 聞かれているのはどこ？",
+   "explain": "Where（どこ）と聞かれたので、場所を答える。Yes / No では答えない。"
+  },
+  {
+   "id": "s5_wh_answer-1-06",
+   "skill": "s5_wh_answer",
+   "level": 1,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "How do you go to school? — ___",
+   "ja": "あなたはどうやって学校に行きますか。",
+   "options": [
+    "I go by bike.",
+    "Yes, I do.",
+    "I go at eight."
+   ],
+   "answer": "I go by bike.",
+   "hint": "Yes / No で答える質問？ 聞かれているのはどこ？",
+   "explain": "How（どうやって）と聞かれたので、やり方（by bike）を答える。at eight は時。"
+  },
+  {
+   "id": "s5_wh_answer-2-01",
+   "skill": "s5_wh_answer",
+   "level": 2,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "Where does Emma live? — ___",
+   "ja": "エマはどこに住んでいますか。",
+   "options": [
+    "She lives near the park.",
+    "Yes, she does.",
+    "She live near the park."
+   ],
+   "answer": "She lives near the park.",
+   "hint": "答えの主語は she。動詞の形は？",
+   "explain": "場所を答える。Emma は she で答え、三単現なので lives。"
+  },
+  {
+   "id": "s5_wh_answer-2-02",
+   "skill": "s5_wh_answer",
+   "level": 2,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "What does Ken have in his bag? — ___",
+   "ja": "ケンはかばんに何を持っていますか。",
+   "options": [
+    "He has a camera.",
+    "Yes, he does.",
+    "He have a camera."
+   ],
+   "answer": "He has a camera.",
+   "hint": "答えの主語は he。動詞の形は？",
+   "explain": "なにを持っているかを答える。Ken は he で答え、三単現なので has。"
+  },
+  {
+   "id": "s5_wh_answer-2-03",
+   "skill": "s5_wh_answer",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "Who is Ms. Green? — ___ is our English teacher.",
+   "ja": "グリーン先生はだれですか。— わたしたちの英語の先生です。",
+   "answer": [
+    "She"
+   ],
+   "hint": "Ms. Green を代名詞にすると？",
+   "explain": "Ms. は女の人につける。Ms. Green（女の人1人）は she で答える。"
+  },
+  {
+   "id": "s5_wh_answer-2-04",
+   "skill": "s5_wh_answer",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "Where is your bike? — ___ is by the door.",
+   "ja": "あなたの自転車はどこにありますか。— ドアのそばにあります。",
+   "answer": [
+    "It"
+   ],
+   "hint": "もの1つを代名詞にすると？",
+   "explain": "your bike（もの1つ）は it で答える。"
+  },
+  {
+   "id": "s5_wh_answer-2-05",
+   "skill": "s5_wh_answer",
+   "level": 2,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "Whose pen is this? — ___",
+   "ja": "これはだれのペンですか。",
+   "options": [
+    "It's mine.",
+    "Yes, it is.",
+    "It's my."
+   ],
+   "answer": "It's mine.",
+   "hint": "Yes / No で答える質問？ 聞かれているのはどこ？",
+   "explain": "Whose（だれの）と聞かれたので「わたしのもの」mine で答える。my はあとに名詞が要る。"
+  },
+  {
+   "id": "s5_wh_answer-2-06",
+   "skill": "s5_wh_answer",
+   "level": 2,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "Which do you like, tea or milk? — ___",
+   "ja": "紅茶と牛乳では、どちらが好きですか。",
+   "options": [
+    "I like milk.",
+    "Yes, I do.",
+    "No, I don't."
+   ],
+   "answer": "I like milk.",
+   "hint": "Yes / No で答える質問？ 聞かれているのはどこ？",
+   "explain": "Which（どちら）と聞かれたので、2つのうちの1つを答える。"
+  },
+  {
+   "id": "s5_wh_answer-3-01",
+   "skill": "s5_wh_answer",
+   "level": 3,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "Where does your sister play tennis? — ___",
+   "ja": "あなたのお姉さんはどこでテニスをしますか。",
+   "options": [
+    "She plays tennis in the park.",
+    "Yes, she plays tennis.",
+    "Her plays tennis in the park.",
+    "She play tennis in the park."
+   ],
+   "answer": "She plays tennis in the park.",
+   "hint": "答えの主語の形・動詞の形・答える中身の3つを見よう",
+   "explain": "場所を答える。your sister は She で答え、三単現なので plays。"
+  },
+  {
+   "id": "s5_wh_answer-3-02",
+   "skill": "s5_wh_answer",
+   "level": 3,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "What does Emma like? — She ___ cats.",
+   "ja": "エマは何が好きですか。— ねこが好きです。",
+   "base": "like",
+   "answer": [
+    "likes"
+   ],
+   "hint": "答えの主語は she。三単現？",
+   "explain": "答えの文には does がないので、she のあとの like に s → likes。"
+  },
+  {
+   "id": "s5_wh_answer-3-03",
+   "skill": "s5_wh_answer",
+   "level": 3,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "Whose bike is this? — It's ___.",
+   "ja": "これはだれの自転車ですか。— わたしのものです。",
+   "answer": [
+    "mine"
+   ],
+   "hint": "「わたしのもの」の形は？",
+   "explain": "「わたしのもの」は mine。"
+  },
+  {
+   "id": "s5_wh_answer-3-04",
+   "skill": "s5_wh_answer",
+   "level": 3,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "When does Ken study? — He ___ after dinner.",
+   "ja": "ケンはいつ勉強しますか。— 夕食のあとに勉強します。",
+   "base": "study",
+   "answer": [
+    "studies"
+   ],
+   "hint": "答えの主語は he。study の s のつけ方は？",
+   "explain": "答えには does がないので s がつく。study は y を i にして es → studies。"
+  },
+  {
+   "id": "s5_wh_answer-3-05",
+   "skill": "s5_wh_answer",
+   "level": 3,
+   "type": "spot",
+   "prompt": "Where does Ken live? の答え。まちがいを1つ直そう",
+   "ja": "彼は駅の近くに住んでいます。",
+   "tokens": [
+    "He",
+    "live",
+    "near",
+    "the",
+    "station"
+   ],
+   "end": ".",
+   "wrong": 1,
+   "fix": "lives",
+   "hint": "答えの主語は he。動詞の形は？",
+   "explain": "答えの文には does がない。主語が he なので live に s → lives。"
+  },
+  {
+   "id": "s5_wh_answer-3-06",
+   "skill": "s5_wh_answer",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "What does your father do on Sundays? の答えを作ろう",
+   "ja": "（父は日曜日に）わたしたちのために夕食を作ります。",
+   "tokens": [
+    "He",
+    "cooks",
+    "dinner",
+    "for",
+    "us"
+   ],
+   "end": ".",
+   "hint": "your father は he で答える",
+   "explain": "疑問詞の質問には文で答える。your father は he で、三単現なので cooks。"
+  },
+  {
+   "id": "s5_howmany_time-1-01",
+   "skill": "s5_howmany_time",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "How many ___ do you have?",
+   "ja": "あなたはペンを何本持っていますか。",
+   "options": [
+    "pens",
+    "pen"
+   ],
+   "answer": "pens",
+   "hint": "How many の後ろは2つ以上の形",
+   "explain": "How many（いくつ）の後ろは2つ以上の形 → pens。"
+  },
+  {
+   "id": "s5_howmany_time-1-02",
+   "skill": "s5_howmany_time",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "What ___ is it? — It's seven.",
+   "ja": "答え：7時です。",
+   "options": [
+    "time",
+    "day"
+   ],
+   "answer": "time",
+   "hint": "答えは何？",
+   "explain": "答えが時刻（seven）なので What time（何時）。"
+  },
+  {
+   "id": "s5_howmany_time-1-03",
+   "skill": "s5_howmany_time",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "How many ___ does Lisa have?",
+   "ja": "リサはうさぎを何びき飼っていますか。",
+   "options": [
+    "rabbits",
+    "rabbit"
+   ],
+   "answer": "rabbits",
+   "hint": "How many の後ろは2つ以上の形",
+   "explain": "How many の後ろは2つ以上の形 → rabbits。"
+  },
+  {
+   "id": "s5_howmany_time-1-04",
+   "skill": "s5_howmany_time",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "What ___ do you like? — I like soccer.",
+   "ja": "答え：サッカーが好きです。",
+   "options": [
+    "sport",
+    "time"
+   ],
+   "answer": "sport",
+   "hint": "答えは何？",
+   "explain": "答えがスポーツ（soccer）なので What sport（何のスポーツ）。"
+  },
+  {
+   "id": "s5_howmany_time-1-05",
+   "skill": "s5_howmany_time",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "___ many books do you have?",
+   "ja": "あなたは本を何冊持っていますか。",
+   "options": [
+    "How",
+    "What"
+   ],
+   "answer": "How",
+   "hint": "「いくつ」は2語のかたまり",
+   "explain": "「いくつ」は How many。"
+  },
+  {
+   "id": "s5_howmany_time-1-06",
+   "skill": "s5_howmany_time",
+   "level": 1,
+   "type": "choice",
+   "prompt": "質問に合う答えをえらぼう",
+   "sentence": "How many cats do you have? — ___",
+   "ja": "あなたはねこを何びき飼っていますか。",
+   "options": [
+    "I have two cats.",
+    "Yes, I do.",
+    "It's two."
+   ],
+   "answer": "I have two cats.",
+   "hint": "Yes / No で答える質問？",
+   "explain": "How many（いくつ）と聞かれたので、数を入れて答える。Yes / No では答えない。"
+  },
+  {
+   "id": "s5_howmany_time-2-01",
+   "skill": "s5_howmany_time",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "How many ___ does Emma have?",
+   "ja": "エマは箱をいくつ持っていますか。",
+   "base": "box",
+   "answer": [
+    "boxes"
+   ],
+   "hint": "How many の後ろは2つ以上の形",
+   "explain": "How many の後ろは2つ以上の形。x で終わる語は es → boxes。"
+  },
+  {
+   "id": "s5_howmany_time-2-02",
+   "skill": "s5_howmany_time",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "___ time does Emma get up?",
+   "ja": "エマは何時に起きますか。",
+   "answer": [
+    "What"
+   ],
+   "hint": "「何時」は2語のかたまり",
+   "explain": "「何時」は What time。"
+  },
+  {
+   "id": "s5_howmany_time-2-03",
+   "skill": "s5_howmany_time",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "How many ___ do you eat every day?",
+   "ja": "あなたは毎日たまごをいくつ食べますか。",
+   "options": [
+    "eggs",
+    "egg",
+    "an egg"
+   ],
+   "answer": "eggs",
+   "hint": "How many の後ろは2つ以上の形",
+   "explain": "How many の後ろは2つ以上の形 → eggs。"
+  },
+  {
+   "id": "s5_howmany_time-2-04",
+   "skill": "s5_howmany_time",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "What time ___ you get up?",
+   "ja": "あなたは何時に起きますか。",
+   "options": [
+    "do",
+    "are",
+    "is"
+   ],
+   "answer": "do",
+   "hint": "What time のあとは、ふつうの疑問文の形",
+   "explain": "get up は一般動詞なので、What time のあとに do you get up。"
+  },
+  {
+   "id": "s5_howmany_time-2-05",
+   "skill": "s5_howmany_time",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "How many balls ___ Ken have?",
+   "ja": "ケンはボールを何個持っていますか。",
+   "options": [
+    "does",
+    "do",
+    "is"
+   ],
+   "answer": "does",
+   "hint": "主語の Ken は三単現？",
+   "explain": "How many balls のあとは疑問文の形。Ken は三単現なので does。"
+  },
+  {
+   "id": "s5_howmany_time-2-06",
+   "skill": "s5_howmany_time",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "___ do you eat dinner? — At seven.",
+   "ja": "答え：7時です。",
+   "options": [
+    "What time",
+    "How many",
+    "What"
+   ],
+   "answer": "What time",
+   "hint": "答えは何？",
+   "explain": "答えが時刻（at seven）なので What time（何時）。"
+  },
+  {
+   "id": "s5_howmany_time-3-01",
+   "skill": "s5_howmany_time",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたはえんぴつを何本持っていますか。",
+   "tokens": [
+    "How many",
+    "pencils",
+    "do",
+    "you",
+    "have"
+   ],
+   "end": "?",
+   "hint": "How many ＋ 名詞で1つのかたまり",
+   "explain": "How many pencils（何本のえんぴつ）を前に出し、そのあとに疑問文 do you have。"
+  },
+  {
+   "id": "s5_howmany_time-3-02",
+   "skill": "s5_howmany_time",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたは何時にねますか。",
+   "tokens": [
+    "What time",
+    "do",
+    "you",
+    "go",
+    "to",
+    "bed"
+   ],
+   "end": "?",
+   "hint": "What time のあとは、ふつうの疑問文の形",
+   "explain": "What time のあとに疑問文 do you go to bed。"
+  },
+  {
+   "id": "s5_howmany_time-3-03",
+   "skill": "s5_howmany_time",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "エマは何のスポーツが好きですか。",
+   "tokens": [
+    "What sport",
+    "does",
+    "Emma",
+    "like"
+   ],
+   "end": "?",
+   "proper": [
+    "Emma"
+   ],
+   "hint": "What ＋ 名詞で1つのかたまり",
+   "explain": "What sport を前に出し、そのあとに疑問文 does Emma like。Emma は三単現なので does。"
+  },
+  {
+   "id": "s5_howmany_time-3-04",
+   "skill": "s5_howmany_time",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "ケンは犬を何びき飼っていますか。",
+   "tokens": [
+    "How many",
+    "dogs",
+    "does",
+    "Ken",
+    "have"
+   ],
+   "end": "?",
+   "proper": [
+    "Ken"
+   ],
+   "hint": "How many の後ろは2つ以上の形",
+   "explain": "How many dogs を前に出し、そのあとに疑問文 does Ken have。does のあとはもとの形 have。"
+  },
+  {
+   "id": "s5_howmany_time-3-05",
+   "skill": "s5_howmany_time",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "あなたはペンを何本持っていますか。",
+   "tokens": [
+    "How",
+    "many",
+    "pen",
+    "do",
+    "you",
+    "have"
+   ],
+   "end": "?",
+   "wrong": 2,
+   "fix": "pens",
+   "hint": "How many の後ろは2つ以上の形",
+   "explain": "How many の後ろは2つ以上の形。pen ではなく pens。"
+  },
+  {
+   "id": "s5_howmany_time-3-06",
+   "skill": "s5_howmany_time",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "リサは何時に起きますか。",
+   "tokens": [
+    "What",
+    "time",
+    "does",
+    "Lisa",
+    "gets",
+    "up"
+   ],
+   "end": "?",
+   "wrong": 4,
+   "fix": "get",
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "does があるので s は1回だけ。gets ではなく get。"
+  },
+  {
+   "id": "s5_preposition-1-01",
+   "skill": "s5_preposition",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "The cat is ___ the box.",
+   "ja": "ねこは箱の中にいます。",
+   "options": [
+    "in",
+    "on",
+    "under"
+   ],
+   "answer": "in",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "「〜の中」は in。"
+  },
+  {
+   "id": "s5_preposition-1-02",
+   "skill": "s5_preposition",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My pen is ___ the desk.",
+   "ja": "わたしのペンは机の上にあります。",
+   "options": [
+    "in",
+    "on",
+    "under"
+   ],
+   "answer": "on",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "「〜の上（くっついて）」は on。"
+  },
+  {
+   "id": "s5_preposition-1-03",
+   "skill": "s5_preposition",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "The ball is ___ the chair.",
+   "ja": "ボールはいすの下にあります。",
+   "options": [
+    "in",
+    "on",
+    "under"
+   ],
+   "answer": "under",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "「〜の下」は under。"
+  },
+  {
+   "id": "s5_preposition-1-04",
+   "skill": "s5_preposition",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I get up ___ six.",
+   "ja": "わたしは6時に起きます。",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "at",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "時刻（6時）は at。"
+  },
+  {
+   "id": "s5_preposition-1-05",
+   "skill": "s5_preposition",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "We have a party ___ Sunday.",
+   "ja": "わたしたちは日曜日にパーティーをします。",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "on",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "曜日（日曜日）は on。"
+  },
+  {
+   "id": "s5_preposition-1-06",
+   "skill": "s5_preposition",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My birthday is ___ April.",
+   "ja": "わたしの誕生日は4月です。",
+   "options": [
+    "at",
+    "on",
+    "in"
+   ],
+   "answer": "in",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "月（4月）は in。"
+  },
+  {
+   "id": "s5_preposition-2-01",
+   "skill": "s5_preposition",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "My bag is ___ the bed.",
+   "ja": "わたしのかばんはベッドの下にあります。",
+   "answer": [
+    "under"
+   ],
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "「〜の下」は under。"
+  },
+  {
+   "id": "s5_preposition-2-02",
+   "skill": "s5_preposition",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "I play tennis ___ Saturdays.",
+   "ja": "わたしは土曜日にテニスをします。",
+   "answer": [
+    "on"
+   ],
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "曜日は on。on Saturdays で「（毎週）土曜日に」。"
+  },
+  {
+   "id": "s5_preposition-2-03",
+   "skill": "s5_preposition",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "School starts ___ eight thirty.",
+   "ja": "学校は8時30分に始まります。",
+   "answer": [
+    "at"
+   ],
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "時刻（8時30分）は at。"
+  },
+  {
+   "id": "s5_preposition-2-04",
+   "skill": "s5_preposition",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "Our school festival is ___ October.",
+   "ja": "わたしたちの学校の文化祭は10月です。",
+   "answer": [
+    "in"
+   ],
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "月（10月）は in。"
+  },
+  {
+   "id": "s5_preposition-2-05",
+   "skill": "s5_preposition",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "The library is ___ the station.",
+   "ja": "図書館は駅のそばにあります。",
+   "options": [
+    "by",
+    "on",
+    "under"
+   ],
+   "answer": "by",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "「〜のそば」は by。"
+  },
+  {
+   "id": "s5_preposition-2-06",
+   "skill": "s5_preposition",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "What time do you eat dinner? — ___ seven.",
+   "ja": "あなたは何時に夕食を食べますか。— 7時です。",
+   "options": [
+    "At",
+    "On",
+    "In"
+   ],
+   "answer": "At",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "時刻（7時）は at。"
+  },
+  {
+   "id": "s5_preposition-3-01",
+   "skill": "s5_preposition",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしは日曜日に英語を勉強します。",
+   "tokens": [
+    "I",
+    "study",
+    "English",
+    "at",
+    "Sunday"
+   ],
+   "end": ".",
+   "wrong": 3,
+   "fix": "on",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "曜日は on。at は時刻のときに使う。"
+  },
+  {
+   "id": "s5_preposition-3-02",
+   "skill": "s5_preposition",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしの誕生日は7月です。",
+   "tokens": [
+    "My",
+    "birthday",
+    "is",
+    "on",
+    "July"
+   ],
+   "end": ".",
+   "wrong": 3,
+   "fix": "in",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "月は in。on は曜日のときに使う。"
+  },
+  {
+   "id": "s5_preposition-3-03",
+   "skill": "s5_preposition",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "ねこはテーブルの下にいます。",
+   "tokens": [
+    "The",
+    "cat",
+    "is",
+    "on",
+    "the",
+    "table"
+   ],
+   "end": ".",
+   "wrong": 3,
+   "fix": "under",
+   "hint": "日本語は「上」？「下」？",
+   "explain": "「〜の下」は under。on は「〜の上」。"
+  },
+  {
+   "id": "s5_preposition-3-04",
+   "skill": "s5_preposition",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたのかばんは机の下にあります。",
+   "tokens": [
+    "Your",
+    "bag",
+    "is",
+    "under",
+    "the",
+    "desk"
+   ],
+   "end": ".",
+   "hint": "中・上・下？ 時刻・曜日・月？",
+   "explain": "だれが・なにが（Your bag）→ ＝（is）→ どこ（under the desk）の順。"
+  },
+  {
+   "id": "s5_preposition-3-05",
+   "skill": "s5_preposition",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "エマは金曜日にピアノを練習しますか。",
+   "tokens": [
+    "Does",
+    "Emma",
+    "practice",
+    "the",
+    "piano",
+    "on",
+    "Fridays"
+   ],
+   "end": "?",
+   "proper": [
+    "Emma",
+    "Fridays"
+   ],
+   "hint": "疑問文は助っ人がいちばん前。いつ、は最後",
+   "explain": "Does Emma practice the piano のあとに「いつ」on Fridays。曜日は on。"
+  },
+  {
+   "id": "s5_preposition-3-06",
+   "skill": "s5_preposition",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "トムは土曜日は10時に起きます。",
+   "options": [
+    "Tom gets up at ten on Saturdays.",
+    "Tom gets up on ten at Saturdays.",
+    "Tom gets up in ten on Saturdays.",
+    "Tom get up at ten on Saturdays."
+   ],
+   "answer": "Tom gets up at ten on Saturdays.",
+   "hint": "時刻・曜日の前の語と、動詞の形を見よう",
+   "explain": "時刻（10時）は at、曜日（土曜日）は on。主語の Tom は三単現なので gets。"
+  },
+  {
+   "id": "s6_ing_form-1-01",
+   "skill": "s6_ing_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My mother is ___ lunch.",
+   "ja": "母は昼ごはんを作っているところです。",
+   "options": [
+    "making",
+    "makeing"
+   ],
+   "answer": "making",
+   "hint": "make は e で終わる",
+   "explain": "e で終わる語は e をとって ing → making。"
+  },
+  {
+   "id": "s6_ing_form-1-02",
+   "skill": "s6_ing_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "The dog is ___ fast.",
+   "ja": "犬は速く走っているところです。",
+   "options": [
+    "running",
+    "runing"
+   ],
+   "answer": "running",
+   "hint": "run は最後の文字を重ねる語",
+   "explain": "run は最後の n を重ねて ing → running。"
+  },
+  {
+   "id": "s6_ing_form-1-03",
+   "skill": "s6_ing_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Aki is ___ English.",
+   "ja": "アキは英語を勉強しているところです。",
+   "options": [
+    "studying",
+    "studing"
+   ],
+   "answer": "studying",
+   "hint": "study の y はどうする？",
+   "explain": "study はそのまま ing → studying。y をとったり i にしたりしない。"
+  },
+  {
+   "id": "s6_ing_form-1-04",
+   "skill": "s6_ing_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Ken is ___ his bike.",
+   "ja": "ケンは自転車に乗っているところです。",
+   "options": [
+    "riding",
+    "rideing"
+   ],
+   "answer": "riding",
+   "hint": "ride は e で終わる",
+   "explain": "e で終わる語は e をとって ing → riding。"
+  },
+  {
+   "id": "s6_ing_form-1-05",
+   "skill": "s6_ing_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Tom is ___ in the sea.",
+   "ja": "トムは海で泳いでいるところです。",
+   "options": [
+    "swimming",
+    "swiming"
+   ],
+   "answer": "swimming",
+   "hint": "swim は最後の文字を重ねる語",
+   "explain": "swim は最後の m を重ねて ing → swimming。"
+  },
+  {
+   "id": "s6_ing_form-1-06",
+   "skill": "s6_ing_form",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I am ___ a book.",
+   "ja": "わたしは本を読んでいるところです。",
+   "options": [
+    "reading",
+    "readding"
+   ],
+   "answer": "reading",
+   "hint": "read はふつうの語？ 重ねる語？",
+   "explain": "read はふつうの語。そのまま ing → reading。重ねるのは run・swim・sit のような語。"
+  },
+  {
+   "id": "s6_ing_form-2-01",
+   "skill": "s6_ing_form",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を ing の形にして（　）に書こう",
+   "sentence": "Emma is ___ a cake.",
+   "ja": "エマはケーキを作っているところです。",
+   "base": "make",
+   "answer": [
+    "making"
+   ],
+   "hint": "make は e で終わる",
+   "explain": "e で終わる語は e をとって ing → making。"
+  },
+  {
+   "id": "s6_ing_form-2-02",
+   "skill": "s6_ing_form",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を ing の形にして（　）に書こう",
+   "sentence": "I am ___ a picture.",
+   "ja": "わたしは絵をかいているところです。",
+   "base": "draw",
+   "answer": [
+    "drawing"
+   ],
+   "hint": "e で終わる？ 最後の文字を重ねる語？",
+   "explain": "draw はふつうの語。そのまま ing → drawing。"
+  },
+  {
+   "id": "s6_ing_form-2-03",
+   "skill": "s6_ing_form",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を ing の形にして（　）に書こう",
+   "sentence": "They are ___ in the park.",
+   "ja": "彼らは公園で走っているところです。",
+   "base": "run",
+   "answer": [
+    "running"
+   ],
+   "hint": "run は最後の文字を重ねる語",
+   "explain": "run は最後の n を重ねて ing → running。"
+  },
+  {
+   "id": "s6_ing_form-2-04",
+   "skill": "s6_ing_form",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を ing の形にして（　）に書こう",
+   "sentence": "We are ___ in the gym.",
+   "ja": "わたしたちは体育館でおどっているところです。",
+   "base": "dance",
+   "answer": [
+    "dancing"
+   ],
+   "hint": "dance は e で終わる",
+   "explain": "dance は e で終わるので、e をとって ing → dancing。"
+  },
+  {
+   "id": "s6_ing_form-2-05",
+   "skill": "s6_ing_form",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Mike is ___ by the window.",
+   "ja": "マイクは窓のそばにすわっているところです。",
+   "options": [
+    "sitting",
+    "siting",
+    "sit"
+   ],
+   "answer": "sitting",
+   "hint": "be動詞のあとは ing の形。sit は重ねる語",
+   "explain": "is のあとは ing の形。sit は最後の t を重ねて ing → sitting。"
+  },
+  {
+   "id": "s6_ing_form-2-06",
+   "skill": "s6_ing_form",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My brother is ___ math.",
+   "ja": "兄は数学を勉強しているところです。",
+   "options": [
+    "studying",
+    "studing",
+    "studies"
+   ],
+   "answer": "studying",
+   "hint": "be動詞のあとは ing の形",
+   "explain": "is のあとは ing の形。study はそのまま ing → studying。studies は三単現の形。"
+  },
+  {
+   "id": "s6_ing_form-3-01",
+   "skill": "s6_ing_form",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "トムは公園で走っているところです。",
+   "tokens": [
+    "Tom",
+    "is",
+    "runing",
+    "in",
+    "the",
+    "park"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "running",
+   "hint": "run は最後の文字を重ねる語",
+   "explain": "run は n を重ねて ing → running。"
+  },
+  {
+   "id": "s6_ing_form-3-02",
+   "skill": "s6_ing_form",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "リサはノートに書いているところです。",
+   "tokens": [
+    "Lisa",
+    "is",
+    "writeing",
+    "in",
+    "her",
+    "notebook"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "writing",
+   "hint": "write は e で終わる",
+   "explain": "write は e で終わるので、e をとって ing → writing。"
+  },
+  {
+   "id": "s6_ing_form-3-03",
+   "skill": "s6_ing_form",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしたちは木の下にすわっているところです。",
+   "tokens": [
+    "We",
+    "are",
+    "siting",
+    "under",
+    "the",
+    "tree"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "sitting",
+   "hint": "sit は最後の文字を重ねる語",
+   "explain": "sit は t を重ねて ing → sitting。"
+  },
+  {
+   "id": "s6_ing_form-3-04",
+   "skill": "s6_ing_form",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "ケンとエマは今おどっているところです。",
+   "options": [
+    "Ken and Emma are dancing now.",
+    "Ken and Emma are danceing now.",
+    "Ken and Emma is dancing now.",
+    "Ken and Emma dancing now."
+   ],
+   "answer": "Ken and Emma are dancing now.",
+   "hint": "主語は何人？ be動詞はある？ dance の ing の形は？",
+   "explain": "Ken and Emma は2人なので are。dance は e をとって ing → dancing。be動詞をわすれない。"
+  },
+  {
+   "id": "s6_ing_form-3-05",
+   "skill": "s6_ing_form",
+   "level": 3,
+   "type": "input",
+   "prompt": "もとの語を ing の形にして（　）に書こう",
+   "sentence": "My sister is ___ my computer.",
+   "ja": "姉はわたしのコンピューターを使っているところです。",
+   "base": "use",
+   "answer": [
+    "using"
+   ],
+   "hint": "use は e で終わる",
+   "explain": "use は e で終わるので、e をとって ing → using。"
+  },
+  {
+   "id": "s6_ing_form-3-06",
+   "skill": "s6_ing_form",
+   "level": 3,
+   "type": "input",
+   "prompt": "もとの語を ing の形にして（　）に書こう",
+   "sentence": "My father is ___ a picture of us.",
+   "ja": "父はわたしたちの写真をとっているところです。",
+   "base": "take",
+   "answer": [
+    "taking"
+   ],
+   "hint": "take は e で終わる",
+   "explain": "take は e で終わるので、e をとって ing → taking。"
+  },
+  {
+   "id": "s6_progressive-1-01",
+   "skill": "s6_progressive",
+   "level": 1,
+   "type": "tag",
+   "prompt": "主語と動詞をタップしよう",
+   "ja": "ケンはテニスをしているところです。",
+   "tokens": [
+    "Ken",
+    "is",
+    "playing",
+    "tennis"
+   ],
+   "end": ".",
+   "targets": {
+    "subject": [
+     0
+    ],
+    "verb": [
+     1,
+     2
+    ]
+   },
+   "hint": "動詞は be動詞＋ing でひとかたまり",
+   "explain": "主語は Ken。進行形は is playing（be動詞＋ing）で1つの動詞。"
+  },
+  {
+   "id": "s6_progressive-1-02",
+   "skill": "s6_progressive",
+   "level": 1,
+   "type": "tag",
+   "prompt": "主語と動詞をタップしよう",
+   "ja": "姉は本を読んでいるところです。",
+   "tokens": [
+    "My",
+    "sister",
+    "is",
+    "reading",
+    "a",
+    "book"
+   ],
+   "end": ".",
+   "targets": {
+    "subject": [
+     0,
+     1
+    ],
+    "verb": [
+     2,
+     3
+    ]
+   },
+   "hint": "主語は2語。動詞は be動詞＋ing でひとかたまり",
+   "explain": "主語は My sister。動詞は is reading（be動詞＋ing）。"
+  },
+  {
+   "id": "s6_progressive-1-03",
+   "skill": "s6_progressive",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I ___ tennis every day.",
+   "ja": "わたしは毎日テニスをします。",
+   "options": [
+    "play",
+    "am playing"
+   ],
+   "answer": "play",
+   "hint": "ふだんのこと？ 今しているところ？ 合図の語を見よう",
+   "explain": "every day（毎日）は、ふだんのこと。ふつうの文で play。"
+  },
+  {
+   "id": "s6_progressive-1-04",
+   "skill": "s6_progressive",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Look! The dog ___.",
+   "ja": "見て！ 犬が走っているよ。",
+   "options": [
+    "runs",
+    "is running"
+   ],
+   "answer": "is running",
+   "hint": "ふだんのこと？ 今しているところ？ 合図の語を見よう",
+   "explain": "Look!（見て！）は、今目の前で起きていることの合図。進行形で is running。"
+  },
+  {
+   "id": "s6_progressive-1-05",
+   "skill": "s6_progressive",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Mike ___ the guitar now.",
+   "ja": "マイクは今ギターをひいているところです。",
+   "options": [
+    "plays",
+    "is playing"
+   ],
+   "answer": "is playing",
+   "hint": "ふだんのこと？ 今しているところ？ 合図の語を見よう",
+   "explain": "now（今）は、今しているところの合図。進行形で is playing。"
+  },
+  {
+   "id": "s6_progressive-1-06",
+   "skill": "s6_progressive",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My mother ___ coffee every morning.",
+   "ja": "母は毎朝コーヒーを飲みます。",
+   "options": [
+    "drinks",
+    "is drinking"
+   ],
+   "answer": "drinks",
+   "hint": "ふだんのこと？ 今しているところ？ 合図の語を見よう",
+   "explain": "every morning（毎朝）は、ふだんのこと。ふつうの文で drinks。"
+  },
+  {
+   "id": "s6_progressive-2-01",
+   "skill": "s6_progressive",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I ___ TV now.",
+   "ja": "わたしは今テレビを見ているところです。",
+   "options": [
+    "am watching",
+    "am watch",
+    "watching"
+   ],
+   "answer": "am watching",
+   "hint": "be動詞＋ing の2つがそろっている？",
+   "explain": "今しているところは be動詞＋ing。am watch は ing がない、watching は be動詞がない。"
+  },
+  {
+   "id": "s6_progressive-2-02",
+   "skill": "s6_progressive",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "___ you studying now?",
+   "ja": "あなたは今勉強しているところですか。",
+   "options": [
+    "Are",
+    "Do",
+    "Is"
+   ],
+   "answer": "Are",
+   "hint": "進行形の助っ人は be動詞",
+   "explain": "進行形の疑問文は be動詞を前に出す。主語が you なので Are。Do は使わない。"
+  },
+  {
+   "id": "s6_progressive-2-03",
+   "skill": "s6_progressive",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Tom ___ cleaning his room.",
+   "ja": "トムは部屋をそうじしているところではありません。",
+   "options": [
+    "isn't",
+    "doesn't",
+    "don't"
+   ],
+   "answer": "isn't",
+   "hint": "進行形の助っ人は be動詞",
+   "explain": "進行形の否定文は be動詞の後ろに not。is not → isn't。doesn't は使わない。"
+  },
+  {
+   "id": "s6_progressive-2-04",
+   "skill": "s6_progressive",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "Emma ___ cooking dinner now.",
+   "ja": "エマは今夕食を作っているところです。",
+   "answer": [
+    "is"
+   ],
+   "hint": "ing の前に何が要る？",
+   "explain": "進行形は be動詞＋ing。主語が Emma（1人）なので is。"
+  },
+  {
+   "id": "s6_progressive-2-05",
+   "skill": "s6_progressive",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "Are you reading a book? — Yes, I ___.",
+   "ja": "あなたは本を読んでいるところですか。— はい、そうです。",
+   "answer": [
+    "am"
+   ],
+   "hint": "聞かれた助っ人で答える",
+   "explain": "Are で聞かれたら be動詞で答える。主語が I なので am。"
+  },
+  {
+   "id": "s6_progressive-2-06",
+   "skill": "s6_progressive",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "What ___ you doing? — I'm making a cake.",
+   "ja": "あなたは何をしているところですか。— ケーキを作っています。",
+   "options": [
+    "are",
+    "do",
+    "is"
+   ],
+   "answer": "are",
+   "hint": "進行形の助っ人は be動詞",
+   "explain": "doing（している）があるので進行形。What のあとに be動詞の疑問文 are you doing。"
+  },
+  {
+   "id": "s6_progressive-3-01",
+   "skill": "s6_progressive",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "ケンは昼ごはんを作っているところです。",
+   "tokens": [
+    "Ken",
+    "is",
+    "making",
+    "lunch"
+   ],
+   "end": ".",
+   "proper": [
+    "Ken"
+   ],
+   "hint": "動詞は be動詞＋ing でひとかたまり",
+   "explain": "だれが（Ken）→ どうしている（is making）→ なにを（lunch）。"
+  },
+  {
+   "id": "s6_progressive-3-02",
+   "skill": "s6_progressive",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたはテレビを見ているところですか。",
+   "tokens": [
+    "Are",
+    "you",
+    "watching",
+    "TV"
+   ],
+   "end": "?",
+   "proper": [
+    "TV"
+   ],
+   "hint": "進行形の疑問文は be動詞を前に",
+   "explain": "be動詞 Are を前に出す。そのあとに主語 you と watching。"
+  },
+  {
+   "id": "s6_progressive-3-03",
+   "skill": "s6_progressive",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたのお姉さんは何をしているところですか。",
+   "tokens": [
+    "What",
+    "is",
+    "your",
+    "sister",
+    "doing"
+   ],
+   "end": "?",
+   "hint": "疑問詞 ＋ 進行形の疑問文",
+   "explain": "What のあとに疑問文 is your sister doing。助っ人は be動詞 is。"
+  },
+  {
+   "id": "s6_progressive-3-04",
+   "skill": "s6_progressive",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしは今ピアノをひいているところです。",
+   "tokens": [
+    "I",
+    "am",
+    "play",
+    "the",
+    "piano",
+    "now"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "playing",
+   "hint": "be動詞＋ing の2つがそろっている？",
+   "explain": "今しているところは be動詞＋ing。am があるので play を playing に。"
+  },
+  {
+   "id": "s6_progressive-3-05",
+   "skill": "s6_progressive",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしたちは海で泳いでいるところです。",
+   "tokens": [
+    "We",
+    "is",
+    "swimming",
+    "in",
+    "the",
+    "sea"
+   ],
+   "end": ".",
+   "wrong": 1,
+   "fix": "are",
+   "hint": "主語は何人？",
+   "explain": "主語の we は2人以上なので are。進行形でも be動詞は主語で決まる。"
+  },
+  {
+   "id": "s6_progressive-3-06",
+   "skill": "s6_progressive",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "エマは今ピアノをひいているところではありません。",
+   "options": [
+    "Emma isn't playing the piano now.",
+    "Emma doesn't playing the piano now.",
+    "Emma isn't play the piano now.",
+    "Emma not playing the piano now."
+   ],
+   "answer": "Emma isn't playing the piano now.",
+   "hint": "進行形の否定文。助っ人はだれ？",
+   "explain": "進行形の否定文は be動詞の後ろに not。isn't ＋ playing。doesn't は使わない。"
+  },
+  {
+   "id": "s6_want_to-1-01",
+   "skill": "s6_want_to",
+   "level": 1,
+   "type": "tag",
+   "prompt": "主語と動詞をタップしよう",
+   "ja": "わたしはカレーが食べたいです。",
+   "tokens": [
+    "I",
+    "want",
+    "to",
+    "eat",
+    "curry"
+   ],
+   "end": ".",
+   "targets": {
+    "subject": [
+     0
+    ],
+    "verb": [
+     1
+    ]
+   },
+   "hint": "文の動詞は1つだけ",
+   "explain": "主語は I、文の動詞は want。to eat は「食べること」というかたまりで、のこり（なにを）に入る。"
+  },
+  {
+   "id": "s6_want_to-1-02",
+   "skill": "s6_want_to",
+   "level": 1,
+   "type": "tag",
+   "prompt": "主語と動詞をタップしよう",
+   "ja": "ユキはピアノをひきたいです。",
+   "tokens": [
+    "Yuki",
+    "wants",
+    "to",
+    "play",
+    "the",
+    "piano"
+   ],
+   "end": ".",
+   "targets": {
+    "subject": [
+     0
+    ],
+    "verb": [
+     1
+    ]
+   },
+   "hint": "文の動詞は1つだけ",
+   "explain": "主語は Yuki、文の動詞は wants。to play the piano は「ピアノをひくこと」で、のこり。"
+  },
+  {
+   "id": "s6_want_to-1-03",
+   "skill": "s6_want_to",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I want ___ a new bike.",
+   "ja": "わたしは新しい自転車を買いたいです。",
+   "options": [
+    "to buy",
+    "buy"
+   ],
+   "answer": "to buy",
+   "hint": "「〜したい」は want ＋ ？",
+   "explain": "「〜したい」は want to ＋ もとの形。to をわすれない。"
+  },
+  {
+   "id": "s6_want_to-1-04",
+   "skill": "s6_want_to",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Emma wants to ___ a cake.",
+   "ja": "エマはケーキを作りたいです。",
+   "options": [
+    "make",
+    "makes"
+   ],
+   "answer": "make",
+   "hint": "to の後ろは、もとの形",
+   "explain": "s は wants にもうついている。to の後ろは、いつももとの形 make。"
+  },
+  {
+   "id": "s6_want_to-1-05",
+   "skill": "s6_want_to",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I want to ___ a singer.",
+   "ja": "わたしは歌手になりたいです。",
+   "options": [
+    "be",
+    "am"
+   ],
+   "answer": "be",
+   "hint": "to の後ろは、もとの形",
+   "explain": "to の後ろは、もとの形。am・are・is のもとの形は be。"
+  },
+  {
+   "id": "s6_want_to-1-06",
+   "skill": "s6_want_to",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Ken ___ to see pandas.",
+   "ja": "ケンはパンダを見たいです。",
+   "options": [
+    "wants",
+    "want"
+   ],
+   "answer": "wants",
+   "hint": "主語の Ken は三単現？",
+   "explain": "文の動詞は want。主語の Ken は三単現なので wants。"
+  },
+  {
+   "id": "s6_want_to-2-01",
+   "skill": "s6_want_to",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Ken wants to ___ soccer.",
+   "ja": "ケンはサッカーをしたいです。",
+   "options": [
+    "play",
+    "plays",
+    "playing"
+   ],
+   "answer": "play",
+   "hint": "to の後ろは、もとの形",
+   "explain": "to の後ろはもとの形 play。s は wants についている。"
+  },
+  {
+   "id": "s6_want_to-2-02",
+   "skill": "s6_want_to",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "I ___ to go to the library.",
+   "ja": "わたしは図書館に行きたいです。",
+   "options": [
+    "want",
+    "am want",
+    "wants"
+   ],
+   "answer": "want",
+   "hint": "動詞は1つだけ。主語は I",
+   "explain": "主語が I なので want。am を入れると動詞が2つになる。"
+  },
+  {
+   "id": "s6_want_to-2-03",
+   "skill": "s6_want_to",
+   "level": 2,
+   "type": "input",
+   "prompt": "（　）に入る語を1語で書こう",
+   "sentence": "I want ___ read this book.",
+   "ja": "わたしはこの本を読みたいです。",
+   "answer": [
+    "to"
+   ],
+   "hint": "「〜したい」は want ＋ ？ ＋ もとの形",
+   "explain": "「〜したい」は want to ＋ もとの形。"
+  },
+  {
+   "id": "s6_want_to-2-04",
+   "skill": "s6_want_to",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "Do you want to ___ to my party?",
+   "ja": "あなたはわたしのパーティーに来たいですか。",
+   "base": "come",
+   "answer": [
+    "come"
+   ],
+   "hint": "to の後ろは、もとの形",
+   "explain": "to の後ろはもとの形なので come のまま。"
+  },
+  {
+   "id": "s6_want_to-2-05",
+   "skill": "s6_want_to",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "___ you want to eat pizza?",
+   "ja": "あなたはピザを食べたいですか。",
+   "options": [
+    "Do",
+    "Are",
+    "Does"
+   ],
+   "answer": "Do",
+   "hint": "文の動詞 want は be動詞？ 一般動詞？",
+   "explain": "文の動詞 want は一般動詞なので、助っ人は do。主語が you なので Do。"
+  },
+  {
+   "id": "s6_want_to-2-06",
+   "skill": "s6_want_to",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "My sister ___ to be a doctor.",
+   "ja": "姉は医者になりたいと思っています。",
+   "base": "want",
+   "answer": [
+    "wants"
+   ],
+   "hint": "主語の My sister は三単現？",
+   "explain": "文の動詞は want。主語の My sister は1人なので wants。"
+  },
+  {
+   "id": "s6_want_to-3-01",
+   "skill": "s6_want_to",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "わたしはギターをひきたいです。",
+   "tokens": [
+    "I",
+    "want",
+    "to",
+    "play",
+    "the",
+    "guitar"
+   ],
+   "end": ".",
+   "proper": [
+    "I"
+   ],
+   "hint": "want to ＋ もとの形でひとかたまり",
+   "explain": "だれが（I）→ どうする（want）→ なにを（to play the guitar：ギターをひくこと）。"
+  },
+  {
+   "id": "s6_want_to-3-02",
+   "skill": "s6_want_to",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたは何を食べたいですか。",
+   "tokens": [
+    "What",
+    "do",
+    "you",
+    "want",
+    "to",
+    "eat"
+   ],
+   "end": "?",
+   "hint": "疑問詞 ＋ ふつうの疑問文の形",
+   "explain": "What のあとに疑問文 do you want to eat。助っ人 do は want のためにいる。"
+  },
+  {
+   "id": "s6_want_to-3-03",
+   "skill": "s6_want_to",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "エマは泳ぎたくありません。",
+   "tokens": [
+    "Emma",
+    "doesn't",
+    "want",
+    "to",
+    "swim"
+   ],
+   "end": ".",
+   "proper": [
+    "Emma"
+   ],
+   "hint": "否定は want のルール（一般動詞）",
+   "explain": "want は一般動詞。Emma は三単現なので doesn't want。そのあとに to swim。"
+  },
+  {
+   "id": "s6_want_to-3-04",
+   "skill": "s6_want_to",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "ケンはバスケットボールをしたいです。",
+   "tokens": [
+    "Ken",
+    "wants",
+    "to",
+    "plays",
+    "basketball"
+   ],
+   "end": ".",
+   "wrong": 3,
+   "fix": "play",
+   "hint": "to の後ろは、もとの形",
+   "explain": "s は1つの文に1回だけ。wants に s があるので、to の後ろはもとの形 play。"
+  },
+  {
+   "id": "s6_want_to-3-05",
+   "skill": "s6_want_to",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "わたしは海辺に行きたいです。",
+   "tokens": [
+    "I",
+    "am",
+    "want",
+    "to",
+    "go",
+    "to",
+    "the",
+    "beach"
+   ],
+   "end": ".",
+   "wrong": 1,
+   "fix": "（消す）",
+   "hint": "動詞は1つだけ",
+   "explain": "文の動詞は want。am を入れると動詞が2つになるので消す。"
+  },
+  {
+   "id": "s6_want_to-3-06",
+   "skill": "s6_want_to",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "あなたのお姉さんは何を食べたいですか。",
+   "options": [
+    "What does your sister want to eat?",
+    "What does your sister wants to eat?",
+    "What your sister wants to eat?",
+    "What is your sister want to eat?"
+   ],
+   "answer": "What does your sister want to eat?",
+   "hint": "疑問詞のあとは、ふつうの疑問文。s は何回？",
+   "explain": "What のあとに疑問文 does your sister want。does があるので want はもとの形。is は使わない。"
+  },
+  {
+   "id": "s6_look-1-01",
+   "skill": "s6_look",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "You ___ happy.",
+   "ja": "あなたはうれしそうに見えます。",
+   "options": [
+    "look",
+    "see"
+   ],
+   "answer": "look",
+   "hint": "日本語は「〜を見る」？「〜に見える」？",
+   "explain": "「〜に見える」は look ＋ ようす。see は「〜を見る」。"
+  },
+  {
+   "id": "s6_look-1-02",
+   "skill": "s6_look",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Emma ___ tired.",
+   "ja": "エマはつかれているように見えます。",
+   "options": [
+    "looks",
+    "look"
+   ],
+   "answer": "looks",
+   "hint": "主語の Emma は三単現？",
+   "explain": "look は一般動詞。主語の Emma は三単現なので looks。"
+  },
+  {
+   "id": "s6_look-1-03",
+   "skill": "s6_look",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "The dog looks ___.",
+   "ja": "その犬はねむそうです。",
+   "options": [
+    "sleepy",
+    "sleep"
+   ],
+   "answer": "sleepy",
+   "hint": "look の後ろは「ようす」の語",
+   "explain": "look の後ろは「ようす」の語。sleepy（ねむい）。sleep は「ねむる」で動詞。"
+  },
+  {
+   "id": "s6_look-1-04",
+   "skill": "s6_look",
+   "level": 1,
+   "type": "tag",
+   "prompt": "主語と動詞をタップしよう",
+   "ja": "ケンはうれしそうです。",
+   "tokens": [
+    "Ken",
+    "looks",
+    "happy"
+   ],
+   "end": ".",
+   "targets": {
+    "subject": [
+     0
+    ],
+    "verb": [
+     1
+    ]
+   },
+   "hint": "動詞は「どうする」の語",
+   "explain": "主語は Ken、動詞は looks（〜に見える）。happy はようすで、のこり。"
+  },
+  {
+   "id": "s6_look-1-05",
+   "skill": "s6_look",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "You look ___.",
+   "ja": "あなたはいそがしそうですね。",
+   "options": [
+    "busy",
+    "are busy"
+   ],
+   "answer": "busy",
+   "hint": "動詞は1つだけ",
+   "explain": "look がもう動詞。are を入れると動詞が2つになる。"
+  },
+  {
+   "id": "s6_look-1-06",
+   "skill": "s6_look",
+   "level": 1,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Your mother ___ young.",
+   "ja": "あなたのお母さんは若く見えます。",
+   "options": [
+    "looks",
+    "is"
+   ],
+   "answer": "looks",
+   "hint": "日本語は「〜です」？「〜に見える」？",
+   "explain": "「〜に見える」は look。主語の your mother は1人なので looks。is だと「若いです」。"
+  },
+  {
+   "id": "s6_look-2-01",
+   "skill": "s6_look",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "My father ___ tired today.",
+   "ja": "父は今日つかれているように見えます。",
+   "base": "look",
+   "answer": [
+    "looks"
+   ],
+   "hint": "主語の My father は三単現？",
+   "explain": "look は一般動詞。主語の My father は1人なので looks。"
+  },
+  {
+   "id": "s6_look-2-02",
+   "skill": "s6_look",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "You ___ sleepy.",
+   "ja": "あなたはねむそうです。",
+   "base": "look",
+   "answer": [
+    "look"
+   ],
+   "hint": "主語は you",
+   "explain": "主語が you なので s はつけない → look。"
+  },
+  {
+   "id": "s6_look-2-03",
+   "skill": "s6_look",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "Lisa looks ___ today.",
+   "ja": "リサは今日うれしそうです。",
+   "options": [
+    "happy",
+    "is happy",
+    "to happy"
+   ],
+   "answer": "happy",
+   "hint": "動詞は1つだけ",
+   "explain": "looks の後ろに、ようすの語 happy。is を入れると動詞が2つになる。"
+  },
+  {
+   "id": "s6_look-2-04",
+   "skill": "s6_look",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "My parents ___ busy.",
+   "ja": "わたしの両親はいそがしそうです。",
+   "options": [
+    "look",
+    "looks",
+    "are look"
+   ],
+   "answer": "look",
+   "hint": "parents は何人？",
+   "explain": "My parents は2人なので s はつけない → look。are を入れると動詞が2つになる。"
+  },
+  {
+   "id": "s6_look-2-05",
+   "skill": "s6_look",
+   "level": 2,
+   "type": "choice",
+   "prompt": "（　）に入る語をえらぼう",
+   "sentence": "That pizza ___ good.",
+   "ja": "あのピザはおいしそうです。",
+   "options": [
+    "looks",
+    "look",
+    "is look"
+   ],
+   "answer": "looks",
+   "hint": "主語の That pizza は1つ？ 2つ以上？",
+   "explain": "主語の That pizza は1つなので looks。look good で「おいしそう」。"
+  },
+  {
+   "id": "s6_look-2-06",
+   "skill": "s6_look",
+   "level": 2,
+   "type": "input",
+   "prompt": "もとの語を正しい形にして（　）に書こう",
+   "sentence": "Emma doesn't ___ tired.",
+   "ja": "エマはつかれているようには見えません。",
+   "base": "look",
+   "answer": [
+    "look"
+   ],
+   "hint": "does が出てきたら s はどこへ行く？",
+   "explain": "doesn't が s を持っていくので、もとの形 look。"
+  },
+  {
+   "id": "s6_look-3-01",
+   "skill": "s6_look",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "あなたのねこはおなかがすいているようです。",
+   "tokens": [
+    "Your",
+    "cat",
+    "looks",
+    "hungry"
+   ],
+   "end": ".",
+   "hint": "「〜に見える」は look ＋ ようす",
+   "explain": "だれが（Your cat）→ どうする（looks）→ どんな（hungry）。"
+  },
+  {
+   "id": "s6_look-3-02",
+   "skill": "s6_look",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "このカレーはおいしそうです。",
+   "tokens": [
+    "This",
+    "curry",
+    "looks",
+    "delicious"
+   ],
+   "end": ".",
+   "hint": "「〜に見える」は look ＋ ようす",
+   "explain": "なにが（This curry）→ どうする（looks）→ どんな（delicious）。"
+  },
+  {
+   "id": "s6_look-3-03",
+   "skill": "s6_look",
+   "level": 3,
+   "type": "reorder",
+   "prompt": "ならべかえて文を作ろう",
+   "ja": "ケンはつかれているように見えますか。",
+   "tokens": [
+    "Does",
+    "Ken",
+    "look",
+    "tired"
+   ],
+   "end": "?",
+   "proper": [
+    "Ken"
+   ],
+   "hint": "look は一般動詞。疑問文の助っ人は？",
+   "explain": "look は一般動詞なので、疑問文は Does を前に。does のあとはもとの形 look。"
+  },
+  {
+   "id": "s6_look-3-04",
+   "skill": "s6_look",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "兄はねむそうです。",
+   "tokens": [
+    "My",
+    "brother",
+    "look",
+    "sleepy"
+   ],
+   "end": ".",
+   "wrong": 2,
+   "fix": "looks",
+   "hint": "主語の My brother は三単現？",
+   "explain": "主語の My brother は1人なので looks。"
+  },
+  {
+   "id": "s6_look-3-05",
+   "skill": "s6_look",
+   "level": 3,
+   "type": "spot",
+   "prompt": "まちがっている語を1つ見つけて直そう",
+   "ja": "あなたはうれしそうです。",
+   "tokens": [
+    "You",
+    "are",
+    "look",
+    "happy"
+   ],
+   "end": ".",
+   "wrong": 1,
+   "fix": "（消す）",
+   "hint": "動詞は1つだけ",
+   "explain": "look がもう動詞。are を入れると動詞が2つになるので消す。"
+  },
+  {
+   "id": "s6_look-3-06",
+   "skill": "s6_look",
+   "level": 3,
+   "type": "choice",
+   "prompt": "日本語に合う文をえらぼう",
+   "ja": "エマのお母さんはいそがしそうです。",
+   "options": [
+    "Emma's mother looks busy.",
+    "Emma's mother look busy.",
+    "Emma's mother is look busy.",
+    "Emma's mother looks at busy."
+   ],
+   "answer": "Emma's mother looks busy.",
+   "hint": "主語は何人？ 動詞はいくつ？",
+   "explain": "主語の Emma's mother は1人なので looks。is を入れると動詞が2つ。look at は「〜を見る」。"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+  "lessons": [
+    {"no": 1, "title": "英語の文の骨組み", "short": "骨組み", "textbook": "Unit 0・GfC 0, 1"},
+    {"no": 2, "title": "be動詞の文", "short": "be動詞", "textbook": "Unit 1 P1/P3・Unit 2 P1/P3"},
+    {"no": 3, "title": "一般動詞の文と「助っ人」", "short": "一般動詞と do", "textbook": "Unit 1 P2・Unit 2 P2・Unit 4 P3"},
+    {"no": 4, "title": "三単現と代名詞", "short": "三単現", "textbook": "Unit 5・Unit 6"},
+    {"no": 5, "title": "疑問詞", "short": "疑問詞", "textbook": "Unit 3・Unit 4 P1/P2・Unit 6"},
+    {"no": 6, "title": "進行形と want to", "short": "進行形・want to", "textbook": "Unit 7・Unit 8"}
+  ],
+  "skills": [
+    {"id": "s1_subject_verb",  "lesson": 1, "name": "主語と動詞を見つける", "hint": "文のいちばん前のかたまりが主語、そのすぐ後ろが動詞"},
+    {"id": "s1_be_or_general", "lesson": 1, "name": "be動詞か一般動詞か", "hint": "「＝」で言いかえられるときだけ be動詞。「好きです」は like"},
+    {"id": "s1_one_verb",      "lesson": 1, "name": "1つの文に動詞は1つ", "hint": "赤（動詞）が2つあったらまちがい"},
+
+    {"id": "s2_be_choice",     "lesson": 2, "name": "am / are / is を選ぶ", "hint": "I は am、you と2人以上は are、それ以外の1人・1つは is"},
+    {"id": "s2_be_negative",   "lesson": 2, "name": "be動詞の否定文", "hint": "be動詞のすぐ後ろに not"},
+    {"id": "s2_be_question",   "lesson": 2, "name": "be動詞の疑問文と答え", "hint": "be動詞を主語の前に出す。this・that は it で答える"},
+
+    {"id": "s3_do_negative",   "lesson": 3, "name": "一般動詞の否定文（don't）", "hint": "かくれた助っ人 do を出して do not。動詞はそのまま"},
+    {"id": "s3_do_question",   "lesson": 3, "name": "一般動詞の疑問文と答え（Do）", "hint": "Do を前に出す。答えも do で"},
+    {"id": "s3_be_vs_do",      "lesson": 3, "name": "Are か Do か（見分け）", "hint": "まず「この文の動詞は be？ 一般？」"},
+    {"id": "s3_can",           "lesson": 3, "name": "can の文", "hint": "can の後ろはもとの形。否定は cannot、疑問は Can を前に"},
+    {"id": "s3_imperative",    "lesson": 3, "name": "命令文", "hint": "主語を消して動詞から。やめては Don't、be動詞は Be"},
+
+    {"id": "s4_3sg_form",      "lesson": 4, "name": "三単現の s の形", "hint": "ふつうは s、es・ies・has に注意"},
+    {"id": "s4_3sg_judge",     "lesson": 4, "name": "s がつくかを主語で判断", "hint": "I・you 以外の1人・1つ・今のこと"},
+    {"id": "s4_does",          "lesson": 4, "name": "doesn't / Does ＋もとの形", "hint": "s は1回だけ。does が出たら動詞はもとの形"},
+    {"id": "s4_pronoun",       "lesson": 4, "name": "代名詞の形（I・my・me・mine）", "hint": "置く場所で形が変わる。動詞の後ろは「〜を」の形"},
+
+    {"id": "s5_wh_choice",     "lesson": 5, "name": "疑問詞を選ぶ", "hint": "答えの文の、聞かれているところを見る"},
+    {"id": "s5_wh_order",      "lesson": 5, "name": "疑問詞の文の語順", "hint": "疑問詞 ＋ ふつうの疑問文（do you 〜 / is this）"},
+    {"id": "s5_wh_answer",     "lesson": 5, "name": "疑問詞の質問への答え", "hint": "Yes / No では答えない。聞かれたところを答える"},
+    {"id": "s5_howmany_time",  "lesson": 5, "name": "How many・What time・What＋名詞", "hint": "How many の後ろは2つ以上の形"},
+    {"id": "s5_preposition",   "lesson": 5, "name": "場所と時の前置詞", "hint": "in 中・on 上・under 下／at 時刻・on 曜日・in 月"},
+
+    {"id": "s6_ing_form",      "lesson": 6, "name": "ing の形", "hint": "e をとる（making）、重ねる（running）"},
+    {"id": "s6_progressive",   "lesson": 6, "name": "現在進行形の文", "hint": "be動詞＋ing。否定・疑問は be動詞のルール"},
+    {"id": "s6_want_to",       "lesson": 6, "name": "want to ＋ もとの形", "hint": "to の後ろはもとの形。文の動詞は want"},
+    {"id": "s6_look",          "lesson": 6, "name": "look ＋ ようす", "hint": "「〜に見える」。主語が he なら looks"}
+  ],
+  "levels": {
+    "1": "見分ける・選ぶ（ルールを当てはめる）",
+    "2": "形を作る（よくあるまちがいが選択肢に入る・1語を書く）",
+    "3": "文を作る（並べかえ・まちがい直し・2つのルールを合わせる）"
+  }
+}

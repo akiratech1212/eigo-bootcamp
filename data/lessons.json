@@ -1,0 +1,107 @@
+{
+  "_note": "カードの記法: [s:主語] [v:動詞] [h:助っ人] [o:のこり] [w:疑問詞] [x:✕の文] [ok:○の文]。本人用まとめ（src/summary.html）と同じ言い方にそろえる。",
+  "lessons": [
+    {
+      "id": 1,
+      "title": "英語の文の骨組み",
+      "unit": "Unit 0",
+      "goal": "文の中で 主語 と 動詞 を見つけられる。動詞が be動詞 か 一般動詞 か言える。",
+      "video": "media/lesson1.mp4",
+      "cards": [
+        {"t": "英語は「だれが → どうする」が先", "b": "[s:I] [v:play] [o:tennis.]<br>日本語は「どうする」が最後。英語は2番目。"},
+        {"t": "動詞は2種類だけ", "b": "be動詞（am / are / is）＝「＝」<br>[s:I] [v:am] [o:Yuki.]　わたし＝ユキ<br>一般動詞＝する・思う・持つ<br>[s:I] [v:like] [o:dogs.]"},
+        {"t": "1つの文に、動詞は1つだけ", "b": "[x:I am play tennis.]<br>[ok:I play tennis.]<br>be動詞と一般動詞は、いっしょに入らない。"},
+        {"t": "「です」にだまされない", "b": "「犬が好きです」→ 好き＝気持ち＝一般動詞 like<br>「＝」で言いかえられるときだけ be動詞。"}
+      ],
+      "explain": [
+        {"q": "英語の文は、どんな順番でならぶ？", "a": "だれが（主語）→ どうする（動詞）→ のこり（なにを・どこで・いつ）の順。"},
+        {"q": "I am play tennis. はどこがまちがい？ なぜ？", "a": "am と play の2つが動詞になっている。1つの文に動詞は1つだけ。テニスを「する」なので play だけにして I play tennis."}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "be動詞の文",
+      "unit": "Unit 1・2",
+      "goal": "主語を見て am / are / is を選べる。be動詞の否定文・疑問文を作れる。",
+      "video": "media/lesson2.mp4",
+      "cards": [
+        {"t": "am / are / is は主語で決まる", "b": "I → am<br>you・2人以上 → are<br>he / she / this・1人・1つ → is"},
+        {"t": "否定文：be動詞の後ろに not", "b": "[s:He] [v:is] [h:not] [o:busy.]<br>is not → isn't／are not → aren't"},
+        {"t": "疑問文：be動詞を前に出す", "b": "[v:Are] [s:you] [o:a student?]<br>— Yes, I am.／No, I'm not."},
+        {"t": "答え方のコツ", "b": "you で聞かれたら I で答える。<br>this / that で聞かれたら it で答える。"}
+      ],
+      "explain": [
+        {"q": "am / are / is はどうやって選ぶ？", "a": "主語で選ぶ。I なら am、you と2人以上なら are、he・she・this など1人・1つなら is。"},
+        {"q": "He is busy. を否定文と疑問文にするには？", "a": "否定文は is の後ろに not（He is not busy.）。疑問文は is を主語の前に出す（Is he busy?）。"}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "一般動詞の文と「助っ人」",
+      "unit": "Unit 1・2・4",
+      "goal": "一般動詞の否定文・疑問文を do を使って作れる。can と命令文が使える。",
+      "video": "media/lesson3.mp4",
+      "cards": [
+        {"t": "かくれた助っ人 do", "b": "[s:I] [h:(do)] [v:play] [o:tennis.]<br>否定文・疑問文のときだけ出てくる。"},
+        {"t": "否定は don't、疑問は Do を前に", "b": "[s:I] [h:don't] [v:play] [o:tennis.]<br>[h:Do] [s:you] [v:play] [o:tennis?]<br>— Yes, I do.／No, I don't."},
+        {"t": "まず「動詞はどっち？」", "b": "[x:Are you play tennis?]<br>[ok:Do you play tennis?]<br>be動詞の文は be動詞が動く。一般動詞の文は do が動く。"},
+        {"t": "can と命令文", "b": "[s:I] [h:can] [v:swim.]　can の後ろはもとの形。<br>命令文は主語を消して動詞から：Open the door.／Don't run."}
+      ],
+      "explain": [
+        {"q": "Do you play tennis? の Do には、どんな意味がある？", "a": "意味はない。一般動詞の文にかくれている助っ人 do が、疑問文を作るために前に出てきただけ。"},
+        {"q": "Are you play tennis? はなぜまちがい？", "a": "play は一般動詞なので、動くのは助っ人 do。are を入れると動詞が2つになる。正しくは Do you play tennis?"}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "三単現と代名詞",
+      "unit": "Unit 5・6",
+      "goal": "主語が he / she などのとき、動詞に s をつけられる。does で否定文・疑問文を作れる。",
+      "video": "media/lesson4.mp4",
+      "cards": [
+        {"t": "三単現＝I と you 以外の1人・1つ、今", "b": "[s:Ken] [v:plays] [o:tennis.]<br>主語が he / she / it / Ken / my mother のとき s。"},
+        {"t": "助っ人が does に変わる", "b": "[s:He] [h:doesn't] [v:play] [o:tennis.]<br>[h:Does] [s:he] [v:play] [o:tennis?]<br>— Yes, he does.／No, he doesn't."},
+        {"t": "s は1つの文に1回だけ", "b": "[x:He doesn't plays tennis.]<br>[ok:He doesn't play tennis.]<br>does が s を持っていくので、動詞はもとの形。"},
+        {"t": "代名詞は置く場所で形が変わる", "b": "主語の場所 → I / he / she<br>動詞の後ろ → me / him / her<br>I like [o:him.]（I like he. ✕）"}
+      ],
+      "explain": [
+        {"q": "「三単現」の3つの意味は？", "a": "三＝I と you 以外（3人称）、単＝1人・1つ、現＝今・ふだんのこと。"},
+        {"q": "He doesn't plays tennis. はどこがまちがい？", "a": "s は1つの文に1回だけ。does が s を持っているので、動詞はもとの形の play にする。"}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "疑問詞",
+      "unit": "Unit 3・4・6",
+      "goal": "「なに・だれ・どこ・いつ…」と聞く文を、3ステップで作れる。",
+      "video": "media/lesson5.mp4",
+      "cards": [
+        {"t": "疑問詞の文は3ステップ", "b": "① Yes / No の疑問文にする：Do you play tennis on Sunday?<br>② 聞きたいところを疑問詞に：on Sunday → When<br>③ いちばん前に：[w:When] [h:do] [s:you] [v:play] [o:tennis?]"},
+        {"t": "疑問詞いちらん", "b": "What なに／Who だれ／Whose だれの／Which どちら<br>Where どこ／When いつ／How どうやって<br>What time 何時／How many いくつ"},
+        {"t": "答え方のコツ", "b": "Yes / No で答えない。聞かれたところだけ答える。<br>How many の後ろは2つ以上の形（pens）。"},
+        {"t": "よくあるまちがい", "b": "[x:Where you live?]<br>[ok:Where do you live?]<br>疑問詞のあとは、ふつうの疑問文の形。"}
+      ],
+      "explain": [
+        {"q": "疑問詞の文を作る3ステップは？", "a": "① Yes / No の疑問文にする ② 聞きたいところを疑問詞にする ③ 疑問詞をいちばん前に出す。"},
+        {"q": "Where do you live? の do は、どこから来た？", "a": "You live in 〜. にかくれていた助っ人 do。疑問文にするときに前に出てきた。"}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "進行形と want to",
+      "unit": "Unit 7・8",
+      "goal": "「今〜しているところ」「〜したい」が言える。どちらも今までのルールで説明できる。",
+      "video": "media/lesson6.mp4",
+      "cards": [
+        {"t": "進行形＝ be動詞 ＋ ing", "b": "[s:I] [v:am playing] [o:tennis now.]<br>ふだん：I play tennis.／今：I am playing tennis."},
+        {"t": "否定・疑問は be動詞のルール", "b": "[s:I] [v:am] [h:not] [v:playing.]<br>[v:Are] [s:you] [v:playing] [o:tennis?]<br>[x:I am play tennis.]　[x:I playing tennis.]"},
+        {"t": "want to ＋ もとの形", "b": "[s:I] [v:want] [o:to go to the park.]<br>文の動詞は want だけ。to go は「行くこと」。<br>[x:I want go.]"},
+        {"t": "look ＋ ようす", "b": "You look happy.（うれしそう）<br>That cake looks good.（主語が1つなので looks）"}
+      ],
+      "explain": [
+        {"q": "I am playing tennis. と I play tennis. のちがいは？", "a": "I am playing は「今しているところ」。I play は「ふだん・いつもする」。"},
+        {"q": "I am playing の否定文は、なぜ don't を使わない？", "a": "進行形は be動詞の文の仲間なので、be動詞の後ろに not を置く（I am not playing.）。do は一般動詞の文の助っ人。"}
+      ]
+    }
+  ]
+}
