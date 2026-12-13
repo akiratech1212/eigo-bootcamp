@@ -62,10 +62,14 @@
     }).join(' ');
   }
 
-  // 読み上げ（英語）。端末に英語の声があれば使う
+  // 読み上げ（英語）。前に作った音声（media/say/・tools/edu/make_say.py）があればそれを <audio> で鳴らす。
+  // iPhone は消音モードだと端末の読み上げ（speechSynthesis）を鳴らさないが、<audio> は動画と同じく鳴る。
+  // 音声の無い文（AI が作って採用した問題など）は端末の読み上げで読む
   const Speech = {
-    voice: null,
+    voice: null, files: {}, audio: null,
     init() {
+      fetch('media/say/index.json', { cache: 'no-cache' })
+        .then((r) => (r.ok ? r.json() : null)).then((m) => { this.files = (m && m.files) || {}; }).catch(() => {});
       if (!('speechSynthesis' in window)) return;
       const pick = () => {
         const vs = speechSynthesis.getVoices();
@@ -74,7 +78,22 @@
       pick();
       speechSynthesis.onvoiceschanged = pick;
     },
+    can(text) { return !!(text && (this.files[text] || 'speechSynthesis' in window)); },
+    // 鳴らし方を返す: 'file'（音声ファイル）／'speech'（端末の読み上げ）／''（鳴らせない）
     say(text) {
+      if (!text) return '';
+      const key = this.files[text];
+      if (key) {
+        if ('speechSynthesis' in window) speechSynthesis.cancel();
+        const a = this.audio || (this.audio = new Audio());
+        a.src = `media/say/${key}.mp3`;
+        const p = a.play();
+        if (p && p.catch) p.catch(() => this.speak(text));
+        return 'file';
+      }
+      return this.speak(text) ? 'speech' : '';
+    },
+    speak(text) {
       if (!('speechSynthesis' in window) || !text) return false;
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
@@ -122,9 +141,9 @@
 
     function feedback(kind, html) { fbw.innerHTML = `<div class="fb ${kind} pop">${html}</div>`; }
     function sayBtn() {
-      return (Store.state.settings.tts && 'speechSynthesis' in window) ? `<button class="say" data-say="1" aria-label="読み上げ">🔊 きく</button>` : '';
+      return (Store.state.settings.tts && Speech.can(fullSentence(item))) ? `<button class="say" data-say="1" aria-label="読み上げ">🔊 きく</button>` : '';
     }
-    fbw.addEventListener('click', (e) => { if (e.target.closest('[data-say]')) { Speech.say(fullSentence(item)); Store.log('tts', { item: item.id }); } });
+    fbw.addEventListener('click', (e) => { if (e.target.closest('[data-say]')) { const how = Speech.say(fullSentence(item)); Store.log('tts', { item: item.id, how }); } });
 
     // tries 回目の答えを受けて、次へ進むかもう一度かを決める
     function judge(ok, response, retry) {
