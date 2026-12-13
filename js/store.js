@@ -9,6 +9,16 @@
   const cfg = window.EB_CONFIG || {};
   const remoteReady = !!(cfg.supabaseUrl && cfg.anonKey);
 
+  // 鍵を URL の ?k= に置いたままにする（無ければ外す）。iPhone の「ホーム画面に追加」で作ったアイコンは Safari と
+  // 記録の置き場が別なので、URL に鍵が無いとアイコンから開いたときに先生とつながらない（2026-12-13 実例・WebKit bug 181849）。
+  // LINE などのアプリ内ブラウザから「Safari で開く」ときや、ブックマークも同じ
+  function keepKeyInUrl(key) {
+    const hash = location.hash.replace(/[#&]k=[A-Za-z0-9_-]+/, '').replace(/^#&/, '#');
+    const want = location.pathname + (key ? `?k=${key}` : '') + (hash === '#' ? '' : hash);
+    if (want !== location.pathname + location.search + location.hash) history.replaceState(null, '', want);
+  }
+  const standalone = !!((window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || navigator.standalone);
+
   function uid() {
     if (crypto.randomUUID) return crypto.randomUUID();
     return 'x' + Date.now().toString(36) + Math.random().toString(36).slice(2);
@@ -70,6 +80,7 @@
 
   const Store = {
     remoteReady,
+    standalone,   // ホーム画面のアイコンから開いている
     mode: 'local',
     key: null,
     state: null,
@@ -83,14 +94,11 @@
     _flushing: false,
 
     async init() {
-      // 学ぶ人の鍵は URL の #k=… か ?k=… で渡し、端末に覚えて URL から消す
+      // 学ぶ人の鍵は URL の #k=… か ?k=… で渡し、端末に覚える。URL には ?k= の形で残す（keepKeyInUrl）
       const m = (location.hash + '&' + location.search).match(/[#?&]k=([A-Za-z0-9_-]{20,80})/);
-      if (m) {
-        localStorage.setItem(LS_KEY, m[1]);
-        const clean = location.pathname + location.hash.replace(/[#&]?k=[A-Za-z0-9_-]+/, '').replace(/^#&/, '#');
-        history.replaceState(null, '', clean === location.pathname + '#' ? location.pathname : clean);
-      }
+      if (m) localStorage.setItem(LS_KEY, m[1]);
       this.key = localStorage.getItem(LS_KEY);
+      keepKeyInUrl(this.key);
       this.state = Object.assign(blank(), readJSON(LS_STATE, {}));
       this.mode = remoteReady && this.key ? 'remote' : 'local';
       if (this.mode === 'remote') {
@@ -174,7 +182,7 @@
       localStorage.removeItem(LS_STATE); localStorage.removeItem(LS_QUEUE);
       this.state = blank();
     },
-    forgetKey() { localStorage.removeItem(LS_KEY); this.key = null; this.mode = 'local'; },
+    forgetKey() { localStorage.removeItem(LS_KEY); this.key = null; this.mode = 'local'; keepKeyInUrl(null); },
     today, uid, rpc
   };
 
