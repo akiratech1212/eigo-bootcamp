@@ -10,8 +10,19 @@
   const LABEL = {
     app_open: 'アプリを開いた', view: '画面', lesson_open: '回のページ', video_play: '動画を再生', video_progress: '動画の進み',
     explain_reveal: '説明を書いた', self_rate: '説明の自己評価', session_start: '練習を始めた', answer: '答えた', hint: 'ヒント',
-    level_change: 'レベルが変わった', session_end: '練習を終えた', test_end: 'チェックテスト', star: '合格⭐', tts: '読み上げ', export: '書き出し', profile: '名前'
+    level_change: 'レベルが変わった', session_end: '練習を終えた', test_end: 'チェックテスト', star: '合格⭐', tts: '読み上げ', export: '書き出し', profile: '名前',
+    paper_upload: '紙の写真を送った', paper_graded: '紙のまるつけ'
   };
+  const SHEET = { diagA: '紙のチェック A', diagB: '紙のチェック B', p1: '第1回 練習プリント', p2: '第2回 練習プリント', p3: '第3回 練習プリント', p4: '第4回 練習プリント', p5: '第5回 練習プリント', p6: '第6回 練習プリント' };
+  const MARK = { correct: '⭕', wrong: '❌', blank: '空らん', unclear: '読めず' };
+  const UPST = { new: 'まるつけ待ち', graded: 'まるつけ済み', failed: '本人に返した' };
+  // 問題の文。紙の問題（paper-<sheet>-<番号>）は本文が手元に無いので、どの紙の何番かで示す
+  function itemLabel(id) {
+    const it = Engine.bank[id];
+    if (it) return Items.fullSentence(it);
+    const m = /^paper-(\w+)-(\d+)$/.exec(id || '');
+    return m ? `${SHEET[m[1]] || m[1]} ${m[2]}番` : id;
+  }
   const RATE = { ok: '😊 言えた', mid: '🙂 だいたい', not: '🤔 まだ' };
   const pct = (a, b) => (b ? Math.round(a / b * 100) + '%' : '—');
   const dt = (s) => (s ? new Date(s).toLocaleString('ja-JP', { month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit' }) : '—');
@@ -36,8 +47,24 @@
       case 'test_end': return `チェック ${esc(d.form)}：${esc(d.score)}/${esc(d.total)}`;
       case 'star': return `第${esc(d.lesson)}回 ${esc(d.score)}/${esc(d.total)}`;
       case 'app_open': return `${esc(d.mode)}・問題 ${esc(d.items)}・幅 ${esc(d.w)}`;
+      case 'paper_upload': return `${esc(SHEET[d.sheet] || d.sheet)} ${esc(d.pages)}枚${d.error ? '・<span class="ng-t">送れなかった ' + esc(d.error) + '</span>' : ''}`;
+      case 'paper_graded': return `${esc(SHEET[d.sheet] || d.sheet)}：${esc(d.summary || '')}`;
       default: return esc(JSON.stringify(d).slice(0, 120));
     }
+  }
+
+  // 紙のプリント：本人が送った写真の状態と、AI のまるつけ（まちがえた番号と見立て）
+  function paperHTML(d) {
+    const graded = (d.events || []).filter((e) => e.type === 'paper_graded');
+    const ups = d.uploads || [];
+    if (!graded.length && !ups.length) return '';
+    return `<div class="card"><h3>紙のプリント（写真のまるつけ）</h3>
+      ${graded.map((e) => { const x = e.data || {}; const bad = (x.items || []).filter((i) => i.mark !== 'correct');
+        return `<div style="margin:6px 0 10px"><b>${esc(SHEET[x.sheet] || x.sheet)}</b> <span class="muted small">${dt(e.ts)}</span><div class="small">${esc(x.summary || '')}</div>
+          ${bad.length && bad.every((i) => i.mark === 'blank') ? '<div class="small muted">ぜんぶ空らん（解く前の紙かもしれない）</div>' : bad.length ? `<table class="t small">${bad.map((i) => `<tr><td style="white-space:nowrap">${esc(i.no)}番</td><td style="white-space:nowrap">${esc(MARK[i.mark] || i.mark)}</td><td>${esc(i.note || '')}</td></tr>`).join('')}</table>` : '<div class="small ok-t">ぜんぶ ⭕</div>'}</div>`; }).join('')}
+      ${ups.length ? `<h3 style="margin-top:8px">送られた写真</h3><table class="t small"><tr><th>日</th><th>紙</th><th>状態</th></tr>${ups.map((u) => `<tr><td>${dt(u.created_at)}</td><td>${esc(SHEET[u.sheet] || u.sheet)}${u.page > 1 ? ' (' + esc(u.page) + ')' : ''}</td><td>${esc(UPST[u.status] || u.status)}${u.note ? '：' + esc(u.note) : ''}</td></tr>`).join('')}</table>
+        <p class="muted small">写真はまるつけが済んだら消えます（Mac mini が 1 日 4 回・最後の写真から 20 分たった分をまるつけ）。</p>` : ''}
+    </div>`;
   }
 
   // 一人分の記録（Supabase でもローカルでも同じ形にして描く）
@@ -65,9 +92,10 @@
         ${Engine.skills.map((k) => { const a = skillAgg[k.id]; const ss = (s.skills || {})[k.id]; return `<tr><td>${k.lesson}</td><td>${esc(k.name)}</td><td>${ss ? '★'.repeat(ss.level) : '—'}</td><td>${a ? a.n : 0}</td><td>${a ? pct(a.ok, a.n) : '—'}</td><td>${a && a.n7 ? pct(a.ok7, a.n7) + `（${a.n7}）` : '—'}</td></tr>`; }).join('')}
       </table></div>
       <div class="grid2">
-        <div class="card"><h3>よくまちがえる問題</h3>${(d.missed || []).slice(0, 15).map((m) => { const it = Engine.bank[m.item_id]; return `<div class="small" style="margin:4px 0">❌×${m.wrong} <b>${esc(it ? Items.fullSentence(it) : m.item_id)}</b><br><span class="muted">${esc((Engine.skillById[m.skill] || {}).name || m.skill)}</span></div>`; }).join('') || '<p class="muted">まだありません</p>'}</div>
+        <div class="card"><h3>よくまちがえる問題</h3>${(d.missed || []).slice(0, 15).map((m) => { return `<div class="small" style="margin:4px 0">❌×${m.wrong} <b>${esc(itemLabel(m.item_id))}</b><br><span class="muted">${esc((Engine.skillById[m.skill] || {}).name || m.skill)}</span></div>`; }).join('') || '<p class="muted">まだありません</p>'}</div>
         <div class="card"><h3>説明してみよう（本人が書いたこと）</h3>${explains.map((e) => `<div class="small" style="margin:4px 0">${dt(e.ts)}　${evText(e)}</div>`).join('') || '<p class="muted">まだありません</p>'}</div>
       </div>
+      ${paperHTML(d)}
       <div class="card"><h3>行動の記録（新しい順・最大400件）</h3>
         ${(d.events || []).map((e) => `<div class="ev"><span class="muted">${dt(e.ts)}</span><span class="ty">${esc(LABEL[e.type] || e.type)}</span><span>${evText(e)}</span></div>`).join('') || '<p class="muted">まだありません</p>'}
       </div>`;

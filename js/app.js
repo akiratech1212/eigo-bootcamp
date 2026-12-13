@@ -4,7 +4,7 @@
   const { esc } = Items;
   const $app = document.getElementById('app');
   const $nav = document.getElementById('nav');
-  const DAILY_GOAL = 10;
+  const DAILY_GOAL = 20; // 1日の目標（10問のセットを2回・説明メモの宿題と同じ）
   let LESSONS = [];
   let DIAG = null;
   let current = null; // 進行中のセット
@@ -75,8 +75,8 @@
         return `<button class="tile" data-go="#/lesson/${l.id}"><span class="no">第${l.id}回</span><span class="st">${s.stars[l.id] ? '⭐' : s.opened[l.id] ? '' : '<span class="muted small">まだ</span>'}</span><span class="tt">${esc(l.title)}</span><span class="lv">${bars}</span></button>`;
       }).join('')}</div>
       <div class="card">
-        <h2>チェックテスト（20問）</h2>
-        <p class="muted small">今どれくらいできるかを見るテスト。とちゅうで答えは出ません。A と B は同じ形の問題です。</p>
+        <h2>アプリのチェックテスト（20問）</h2>
+        <p class="muted small">今どれくらいできるかを見るテスト。紙のチェックテストとはちがう問題なので、家で何回やっても大丈夫。とちゅうで答えは出ません。</p>
         <div class="row"><button class="btn sub" data-go="#/test/A">チェック A</button><button class="btn sub" data-go="#/test/B">チェック B</button></div>
         ${s.tests.length ? `<div class="muted small">前回：チェック ${esc(s.tests[s.tests.length - 1].form)} ${s.tests[s.tests.length - 1].score} / ${s.tests[s.tests.length - 1].total}</div>` : ''}
       </div>
@@ -356,6 +356,8 @@
         </table></div>`;
       }).join('')}
       ${s.tests.length ? `<div class="card"><h3>チェックテスト</h3><table class="t"><tr><th>日</th><th>テスト</th><th>点</th></tr>${s.tests.map((t) => `<tr><td>${esc(t.ts.slice(0, 10))}</td><td>${esc(t.form)}</td><td>${t.score} / ${t.total}</td></tr>`).join('')}</table></div>` : ''}
+      <div class="card"><h3>紙のプリント</h3><p class="muted small">といた紙のプリントやチェックテストを写真で送ると、先生がまるつけして、次の問題づくりに使います。</p>
+        <button class="btn sub" data-go="#/paper">📷 紙のプリントを送る</button></div>
       <div class="card"><h3>せってい</h3>
         <label style="display:flex;justify-content:space-between;margin:8px 0">英語の読み上げ（🔊）<input type="checkbox" id="opt-tts" ${s.settings.tts ? 'checked' : ''}></label>
         <label style="display:flex;justify-content:space-between;margin:8px 0">効果音<input type="checkbox" id="opt-sound" ${s.settings.sound ? 'checked' : ''}></label>
@@ -375,6 +377,118 @@
       a.href = URL.createObjectURL(blob); a.download = `eb-record-${Store.today()}.json`; a.click();
       Store.log('export', {});
     });
+  }
+
+  // ─── 紙のプリントを送る（写真を先生へ。まるつけは先生の側で AI が手伝う） ───
+  const SHEETS = [['diagA', 'チェック A（紙）'], ['diagB', 'チェック B（紙）']]
+    .concat([1, 2, 3, 4, 5, 6].map((n) => ['p' + n, `第${n}回 練習`]));
+  const sheetName = (k) => (SHEETS.find((x) => x[0] === k) || [k, k])[1];
+  const MAX_PAGES = 4;
+
+  // 写真を長い辺 1600px の JPEG にして、base64 の本文だけを返す（大きすぎたら小さくし直す）
+  async function toJpeg(file) {
+    const url = URL.createObjectURL(file);
+    try {
+      const img = await new Promise((ok, ng) => { const i = new Image(); i.onload = () => ok(i); i.onerror = () => ng(new Error('decode')); i.src = url; });
+      for (const [max, q] of [[1600, 0.8], [1400, 0.7], [1200, 0.6]]) {
+        const s = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+        const c = document.createElement('canvas');
+        c.width = Math.round(img.naturalWidth * s); c.height = Math.round(img.naturalHeight * s);
+        const g = c.getContext('2d'); g.fillStyle = '#fff'; g.fillRect(0, 0, c.width, c.height);
+        g.drawImage(img, 0, 0, c.width, c.height);
+        const d = c.toDataURL('image/jpeg', q);
+        const b = d.slice(d.indexOf(',') + 1);
+        if (b.length <= 1400000) return { b64: b, thumb: d };
+      }
+      throw new Error('big');
+    } finally { URL.revokeObjectURL(url); }
+  }
+
+  function uploadStatus(u) {
+    if (u.status === 'graded') return '✅ まるつけ済み';
+    if (u.status === 'failed') return '⚠️ もう一度送ってね' + (u.note ? `：${esc(u.note)}` : '');
+    return '📨 先生に届いた（まるつけ待ち）';
+  }
+
+  async function paper() {
+    setNav('record');
+    if (Store.mode !== 'remote') {
+      $app.innerHTML = `<div class="top"><h1>📷 紙のプリントを送る</h1></div>
+        <div class="card"><p>${Store.keyInvalid ? '先生からもらった新しい QR を読むと、ここから写真を送れるようになります。' : 'この端末はまだ先生とつながっていません。'}</p>
+        <p class="muted small">紙のプリントは、次の回に先生に見せてね。</p></div>
+        <button class="btn ghost" data-go="#/record">きろくへ</button>`;
+      return;
+    }
+    const pick = { sheet: '', files: [] };
+    let sending = false;
+    const draw = async () => {
+      $app.innerHTML = `<div class="top"><h1>📷 紙のプリントを送る</h1></div>
+        <div class="card"><p class="small">といたプリントを写真で送ると、先生がまるつけして、次の問題づくりに使います。<b>名前の欄は写らなくて大丈夫。</b></p>
+          <h3 style="margin-top:10px">① どのプリント？</h3>
+          <div class="sheets">${SHEETS.map(([k, l]) => `<button class="opt${pick.sheet === k ? ' on' : ''}" data-sheet="${k}">${esc(l)}</button>`).join('')}</div>
+          <h3 style="margin-top:12px">② 写真をとる（${MAX_PAGES}枚まで）</h3>
+          <p class="muted small">明るいところで、紙が画面いっぱいになるように。ななめにならないように。</p>
+          <label class="btn sub" style="display:block;text-align:center">写真をえらぶ／とる<input type="file" id="pf" accept="image/*" multiple hidden></label>
+          <div class="thumbs" id="thumbs">${pick.files.map((f, i) => `<span class="th"><img src="${f.thumb}" alt="${i + 1}枚目"><button data-rm="${i}" aria-label="けす">×</button></span>`).join('')}</div>
+          <button class="btn" id="psend" ${pick.sheet && pick.files.length && !sending ? '' : 'disabled'}>${sending ? '送っています…' : '③ 先生に送る'}</button>
+          <p class="muted small" id="pmsg"></p>
+        </div>
+        <div class="card"><h3>送ったプリント</h3><div id="plist" class="muted small">読みこみ中…</div></div>
+        <button class="btn ghost" data-go="#/record">きろくへ</button>`;
+      $app.querySelectorAll('[data-sheet]').forEach((b) => b.addEventListener('click', () => { pick.sheet = b.dataset.sheet; draw(); }));
+      $app.querySelectorAll('[data-rm]').forEach((b) => b.addEventListener('click', () => { pick.files.splice(+b.dataset.rm, 1); draw(); }));
+      document.getElementById('pf').addEventListener('change', async (e) => {
+        const msg = document.getElementById('pmsg');
+        for (const f of Array.from(e.target.files || [])) {
+          if (pick.files.length >= MAX_PAGES) { toast(`${MAX_PAGES}枚までです`); break; }
+          msg.textContent = '写真をととのえています…';
+          try { pick.files.push(await toJpeg(f)); } catch (err) { toast('この写真は読めませんでした'); }
+        }
+        draw();
+      });
+      document.getElementById('psend').addEventListener('click', send);
+      listMine();
+    };
+    const listMine = async () => {
+      const el = document.getElementById('plist'); if (!el) return;
+      try {
+        const rows = (await Store.rpc('eb_my_uploads', { p_key: Store.key })) || [];
+        el.innerHTML = rows.length
+          ? `<table class="t">${rows.map((u) => `<tr><td style="white-space:nowrap">${esc((u.created_at || '').slice(5, 10).replace('-', '/'))}</td><td>${esc(sheetName(u.sheet))}${u.page > 1 ? ` (${u.page})` : ''}</td><td>${uploadStatus(u)}</td></tr>`).join('')}</table>`
+          : 'まだありません';
+      } catch (e) { el.textContent = e.status === 404 && e.code !== 'P0002' ? 'この機能は準備中です' : 'いまは読みこめませんでした'; }
+    };
+    const send = async () => {
+      if (sending || !pick.sheet || !pick.files.length) return;
+      sending = true;
+      const msg = document.getElementById('pmsg');
+      const b = document.getElementById('psend'); b.disabled = true; b.textContent = '送っています…';
+      pick.files.forEach((f, i) => { if (!f.page) f.page = i + 1; }); // 一部だけ送れたあとの送り直しでも、ページの番号を保つ
+      let ok = 0;
+      for (let i = 0; i < pick.files.length; i++) {
+        msg.textContent = `${i + 1} / ${pick.files.length} 枚目を送っています…`;
+        try {
+          await Store.rpc('eb_upload_paper', { p_key: Store.key, p_sheet: pick.sheet, p_page: pick.files[i].page, p_image: pick.files[i].b64 });
+          ok++;
+        } catch (e) {
+          sending = false;
+          if (e.code === 'P0002') { Store.dropKey(); msg.textContent = '鍵が使えません。先生から新しい QR をもらってね。'; }
+          else if (e.status === 404) msg.textContent = 'この機能は準備中です。紙は次の回に先生に見せてね。';
+          else if (e.code === '54000') msg.textContent = 'きょうはたくさん送ったので、また明日送ってね。';
+          else msg.textContent = '送れませんでした。電波のよいところで、もう一度ためしてね。';
+          b.disabled = false; b.textContent = '③ 先生に送る';
+          if (ok) pick.files.splice(0, ok);
+          Store.log('paper_upload', { sheet: pick.sheet, pages: ok, error: e.code || String(e.status || '') });
+          return;
+        }
+      }
+      Store.log('paper_upload', { sheet: pick.sheet, pages: ok });
+      sending = false; pick.files = []; pick.sheet = '';
+      toast('とどいたよ！');
+      await draw();
+      document.getElementById('pmsg').textContent = `${ok}枚とどきました。まるつけは先生の方でします。`;
+    };
+    draw();
   }
 
   // ─── 道すじ ───
@@ -403,6 +517,7 @@
       return startSet('test', DIAG.forms[f].items.map((it) => ({ id: it.id, item: it, why: 'test' })), { form: f });
     }
     if (parts[0] === 'record') return record();
+    if (parts[0] === 'paper') return paper();
     home();
   }
   document.addEventListener('click', (e) => {
