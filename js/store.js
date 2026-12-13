@@ -48,6 +48,9 @@
     return h;
   }
 
+  // 学ぶ人の鍵が使えない（作り直された・まちがい）。本物の Supabase は P0002 を HTTP 500 で返すので、番号でなく code で見る
+  const badKey = (e) => e && (e.code === 'P0002' || e.status === 404);
+
   async function rpc(name, args, opts) {
     const res = await fetch(`${cfg.supabaseUrl.replace(/\/$/, '')}/rest/v1/rpc/${name}`, {
       method: 'POST',
@@ -57,8 +60,9 @@
     });
     if (!res.ok) {
       let msg = res.status + '';
-      try { const j = await res.json(); msg = j.message || j.hint || msg; } catch (e) { /* 本文なし */ }
-      const err = new Error(msg); err.status = res.status; throw err;
+      let code = '';
+      try { const j = await res.json(); msg = j.message || j.hint || msg; code = j.code || ''; } catch (e) { /* 本文なし */ }
+      const err = new Error(msg); err.status = res.status; err.code = code; throw err;
     }
     const txt = await res.text();
     return txt ? JSON.parse(txt) : null;
@@ -71,6 +75,7 @@
     state: null,
     nickname: '',
     online: false,
+    keyInvalid: false,
     lastError: '',
     sessionId: uid(),
     _saveTimer: null,
@@ -93,7 +98,7 @@
           const r = await rpc('eb_hello', { p_key: this.key });
           this.online = true;
           this.nickname = r.nickname || '';
-          if (!this.state.profile.name && r.nickname) this.state.profile.name = r.nickname;
+          if (!this.state.profile.name && r.nickname) { this.state.profile.name = r.nickname; writeJSON(LS_STATE, this.state); }
           if (r.unlocked) this.state.unlockedByAdmin = r.unlocked;
           const srv = r.state || {};
           // 新しい方を採る（別の端末で進めた分を取りこむ）
@@ -103,7 +108,8 @@
           }
         } catch (e) {
           this.lastError = e.message;
-          if (e.status === 400 || e.status === 404) { this.mode = 'local'; }
+          if (badKey(e)) this.dropKey();
+          else if (e.status === 400) this.mode = 'local';
         }
       }
       window.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') this.flush(true); });
@@ -124,8 +130,11 @@
       try {
         await rpc('eb_put_state', { p_key: this.key, p_state: this.state }, { keepalive });
         this.online = true;
-      } catch (e) { this.lastError = e.message; this.online = false; }
+      } catch (e) { this.lastError = e.message; this.online = false; if (badKey(e)) this.dropKey(); }
     },
+
+    // 鍵が使えないとわかったら、端末の中だけの記録に切りかえる（記録は消さない。新しい QR を読めばまとめて送る）
+    dropKey() { this.mode = 'local'; this.online = false; this.keyInvalid = true; },
 
     // 行動の記録。type は短い英語の名前、data は小さな物だけ
     log(type, data) {
@@ -149,7 +158,7 @@
         writeJSON(LS_QUEUE, readJSON(LS_QUEUE, []).filter((e) => !sent.has(e.cid)));
         this.online = true;
         if (keepalive) this.pushState(true);
-      } catch (e) { this.lastError = e.message; this.online = false; }
+      } catch (e) { this.lastError = e.message; this.online = false; if (badKey(e)) this.dropKey(); }
       this._flushing = false;
     },
 

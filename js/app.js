@@ -57,6 +57,7 @@
       <div class="top"><h1>英文法ブートキャンプ</h1>${streak ? `<span class="chip fire">🔥 ${streak}日れんぞく</span>` : ''}</div>
       ${name ? '' : `<div class="card"><h2>はじめまして！</h2><p class="muted">アプリの中で呼ぶ名前（ニックネーム）を入れてね。本名でなくてOK。</p>
         <div class="row"><input class="ans" id="nick" maxlength="12" placeholder="ニックネーム" style="font-family:var(--font)"><button class="btn" id="nickgo" style="flex:0 0 96px;margin:0">OK</button></div></div>`}
+      ${Store.keyInvalid ? `<div class="card" style="border:2px solid var(--h);background:var(--h-bg)"><h2>🔑 新しい QR を読んでね</h2><p class="small">この端末の「記録を送る鍵」が使えなくなりました。先生からもらった新しい QR をカメラで読むと、また記録が届くようになります。それまでの記録は消えていません。</p></div>` : ''}
       <div class="card hero">
         <div class="muted">${name ? esc(name) + 'さん、' : ''}きょうの練習</div>
         <h2 style="font-size:1.25rem;margin:2px 0 8px">第${cl}回 ${esc(L.title || '')}</h2>
@@ -79,7 +80,7 @@
         <div class="row"><button class="btn sub" data-go="#/test/A">チェック A</button><button class="btn sub" data-go="#/test/B">チェック B</button></div>
         ${s.tests.length ? `<div class="muted small">前回：チェック ${esc(s.tests[s.tests.length - 1].form)} ${s.tests[s.tests.length - 1].score} / ${s.tests[s.tests.length - 1].total}</div>` : ''}
       </div>
-      <p class="muted small center">${Store.mode === 'remote' ? (Store.online ? '☁️ 記録は先生に届いています' : '📴 いまは端末に記録中（つながったら送ります）') : '📱 記録はこの端末に保存しています'}</p>`;
+      <p class="muted small center">${Store.keyInvalid ? '🔑 新しい QR を読むまで、記録はこの端末に残しています' : Store.mode === 'remote' ? (Store.online ? '☁️ 記録は先生に届いています' : '📴 いまは端末に記録中（つながったら送ります）') : '📱 記録はこの端末に保存しています'}</p>`;
     const ng = document.getElementById('nickgo');
     if (ng) ng.addEventListener('click', () => {
       const v = document.getElementById('nick').value.trim().slice(0, 12);
